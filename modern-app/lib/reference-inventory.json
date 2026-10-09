@@ -1,0 +1,251 @@
+[
+  {
+    "path": "mahybe.com/_/assets/avask-B_VRjw1i.html",
+    "bytes": 5692,
+    "sha256": "b83a611af3eba0804ff802d29870ae015676ed42d08d7861a698700e15bb0d7e",
+    "signature": "3c21646f6374797065206874"
+  },
+  {
+    "path": "mahybe.com/_/assets/bearly-D3EFOhRm.html",
+    "bytes": 5692,
+    "sha256": "b83a611af3eba0804ff802d29870ae015676ed42d08d7861a698700e15bb0d7e",
+    "signature": "3c21646f6374797065206874"
+  },
+  {
+    "path": "mahybe.com/_/assets/cevo-DB60Y2t4.html",
+    "bytes": 5692,
+    "sha256": "b83a611af3eba0804ff802d29870ae015676ed42d08d7861a698700e15bb0d7e",
+    "signature": "3c21646f6374797065206874"
+  },
+  {
+    "path": "mahybe.com/_/assets/civica-B9-G_DDu.html",
+    "bytes": 5692,
+    "sha256": "b83a611af3eba0804ff802d29870ae015676ed42d08d7861a698700e15bb0d7e",
+    "signature": "3c21646f6374797065206874"
+  },
+  {
+    "path": "mahybe.com/_/assets/cureoscity-cEKlpbhC.html",
+    "bytes": 5692,
+    "sha256": "b83a611af3eba0804ff802d29870ae015676ed42d08d7861a698700e15bb0d7e",
+    "signature": "3c21646f6374797065206874"
+  },
+  {
+    "path": "mahybe.com/_/assets/lrqa-xn_wVL4l.html",
+    "bytes": 5692,
+    "sha256": "b83a611af3eba0804ff802d29870ae015676ed42d08d7861a698700e15bb0d7e",
+    "signature": "3c21646f6374797065206874"
+  },
+  {
+    "path": "mahybe.com/_/assets/mediacake-BuXqM_bk.html",
+    "bytes": 5692,
+    "sha256": "b83a611af3eba0804ff802d29870ae015676ed42d08d7861a698700e15bb0d7e",
+    "signature": "3c21646f6374797065206874"
+  },
+  {
+    "path": "mahybe.com/_/assets/mrq-cph0YN7Q.html",
+    "bytes": 5692,
+    "sha256": "b83a611af3eba0804ff802d29870ae015676ed42d08d7861a698700e15bb0d7e",
+    "signature": "3c21646f6374797065206874"
+  },
+  {
+    "path": "mahybe.com/_/assets/mythical-CEhuDxOj.html",
+    "bytes": 5692,
+    "sha256": "b83a611af3eba0804ff802d29870ae015676ed42d08d7861a698700e15bb0d7e",
+    "signature": "3c21646f6374797065206874"
+  },
+  {
+    "path": "mahybe.com/_/assets/natwest-rooster-W8943k80.html",
+    "bytes": 5692,
+    "sha256": "b83a611af3eba0804ff802d29870ae015676ed42d08d7861a698700e15bb0d7e",
+    "signature": "3c21646f6374797065206874"
+  },
+  {
+    "path": "mahybe.com/_/assets/pccw-Bp3-8JI4.html",
+    "bytes": 5692,
+    "sha256": "b83a611af3eba0804ff802d29870ae015676ed42d08d7861a698700e15bb0d7e",
+    "signature": "3c21646f6374797065206874"
+  },
+  {
+    "path": "mahybe.com/_/assets/post-office-B9bDUIrT.html",
+    "bytes": 5692,
+    "sha256": "b83a611af3eba0804ff802d29870ae015676ed42d08d7861a698700e15bb0d7e",
+    "signature": "3c21646f6374797065206874"
+  },
+  {
+    "path": "mahybe.com/_/assets/principality-BYKlehgt.html",
+    "bytes": 5692,
+    "sha256": "b83a611af3eba0804ff802d29870ae015676ed42d08d7861a698700e15bb0d7e",
+    "signature": "3c21646f6374797065206874"
+  },
+  {
+    "path": "mahybe.com/assets/bearly-thumb-BE-iau_I.png",
+    "bytes": 350261,
+    "sha256": "77f4d64d048d77200a9ccffaf8edbd1e7719316b748054f2adef4fb156740cd9",
+    "signature": "89504e470d0a1a0a0000000d",
+    "dimensions": [1280, 720]
+  },
+  {
+    "path": "mahybe.com/assets/dan-wood-C3hzXpZA.png",
+    "bytes": 9099,
+    "sha256": "bd62d0eb72f5fc422bacf7d333eada90b0be776712d74fe4da6a0c15089a282e",
+    "signature": "89504e470d0a1a0a0000000d",
+    "dimensions": [150, 150]
+  },
+  {
+    "path": "mahybe.com/assets/diamond-thumb-DIQJI4lW.png",
+    "bytes": 122058,
+    "sha256": "bde149d86b74fc9d31a00d763ccd7b131982d0cc555ffef158301dce3c7c4fb5",
+    "signature": "89504e470d0a1a0a0000000d",
+    "dimensions": [1280, 720]
+  },
+  {
+    "path": "mahybe.com/assets/future-ambition-6QsIs2zK.m4a",
+    "bytes": 252121,
+    "sha256": "9a321b7b761cf53e736affc365cd1685d4d166f8e4c2fe79fd15dfe154263da9",
+    "signature": "0000001c667479704d344120"
+  },
+  {
+    "path": "mahybe.com/assets/future-ambition-B2b881-9.ogg",
+    "bytes": 254863,
+    "sha256": "dd9967852b088bc54edead952b407272f8f3025770da104ee4e1bbb27b28882a",
+    "signature": "4f6767530002000000000000"
+  },
+  {
+    "path": "mahybe.com/assets/george-smerin-_PLp0gho.png",
+    "bytes": 4879,
+    "sha256": "7c7fb38ddcd1addf616c311fdceb17486b9ae31ed2775f9d1ea8d1bd7646b052",
+    "signature": "89504e470d0a1a0a0000000d",
+    "dimensions": [150, 150]
+  },
+  {
+    "path": "mahybe.com/assets/index-CdbuIsh3.js",
+    "bytes": 181140,
+    "sha256": "ff4ccfdb4ae146bc41c13552bfa289f29441b6cb78f507fcf22ee7ccfb50805a",
+    "signature": "696d706f72747b7220617320"
+  },
+  {
+    "path": "mahybe.com/assets/james-acres-Jlfu-b3d.png",
+    "bytes": 7926,
+    "sha256": "d56e770f670ad2671622cdfd2c7633069e11dc93058a5877284dfe04b9b8b587",
+    "signature": "89504e470d0a1a0a0000000d",
+    "dimensions": [150, 150]
+  },
+  {
+    "path": "mahybe.com/assets/james-pixel-CMny9f1A.png",
+    "bytes": 20448,
+    "sha256": "257a0a7644326878dfd71843a1d4d0df37a82c2fbff1a6b02bc857cf9b849e50",
+    "signature": "89504e470d0a1a0a0000000d",
+    "dimensions": [640, 640]
+  },
+  {
+    "path": "mahybe.com/assets/justin-reeves-CyJ4BEOR.png",
+    "bytes": 4253,
+    "sha256": "254960504ef0baab5af48e7f2f55d54bb557fd3f19685a15b7fc833b8f5f29ba",
+    "signature": "89504e470d0a1a0a0000000d",
+    "dimensions": [150, 150]
+  },
+  {
+    "path": "mahybe.com/assets/mark-southworth-BJpp4jYW.png",
+    "bytes": 8353,
+    "sha256": "1da63947e4208483ed03958eaf30105e33caf888b8fd1c3c3e64a4796bcbf5b3",
+    "signature": "89504e470d0a1a0a0000000d",
+    "dimensions": [150, 150]
+  },
+  {
+    "path": "mahybe.com/assets/prerender-BRKl0wYy.js",
+    "bytes": 397040,
+    "sha256": "f66eb1dff9656bfb112f017ebf5dc1d5911e32a6ec213eb59fd7896e238d4b78",
+    "signature": "2866756e6374696f6e28297b"
+  },
+  {
+    "path": "mahybe.com/assets/prerender-DyrM-d8v.css",
+    "bytes": 91574,
+    "sha256": "a0d6b37c3fa1bf3fcf16abc8cfa9ebc5550f92530af85dd21fd7dd4af99c3dd0",
+    "signature": "406b65796672616d6573205f"
+  },
+  {
+    "path": "mahybe.com/assets/sosa-thumb-KiGgMOuz.png",
+    "bytes": 95928,
+    "sha256": "7336c5c3d104633ced3d6c3eee819e813ceacac56911eca960c4f95dd3f135c5",
+    "signature": "89504e470d0a1a0a0000000d",
+    "dimensions": [1280, 720]
+  },
+  {
+    "path": "mahybe.com/cdn-cgi/l/email-protection.html",
+    "bytes": 4716,
+    "sha256": "cbee2fa7ea2bc6ad5f8a62464fcd550de7c25d9f4cbb23bfe8c14568aeec76b2",
+    "signature": "0a3c21444f43545950452068"
+  },
+  {
+    "path": "mahybe.com/cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js",
+    "bytes": 1239,
+    "sha256": "2595496fe48df6fcf9b1bc57c29a744c121eb4dd11566466bc13d2e52e6bbcc8",
+    "signature": "2166756e6374696f6e28297b"
+  },
+  {
+    "path": "mahybe.com/cv/james-mahy-cv.pdf",
+    "bytes": 1712299,
+    "sha256": "fbb60e5343cdca2483989cbc34e37917380e312b057c30950f3ddfa747b49ee4",
+    "signature": "255044462d312e370d0a25b5"
+  },
+  {
+    "path": "mahybe.com/fonts/C64-Pro-Mono.woff2",
+    "bytes": 1820,
+    "sha256": "7b5b54f40173c98a08d0d7f5e6e49e2ab44c674d25c0876fb36bc7402319dc8b",
+    "signature": "774f4632000100000000071c"
+  },
+  {
+    "path": "mahybe.com/hire.html",
+    "bytes": 6826,
+    "sha256": "6c9650bf669d2fc772bcffd33f23569c61406ba819d311bb6cacbf5ff752bc87",
+    "signature": "3c21646f6374797065206874"
+  },
+  {
+    "path": "mahybe.com/icon.svg",
+    "bytes": 394,
+    "sha256": "074edf46ca53b618dfec6a9583caadc5a7c77a952c8d4481ff119b202dd3a2d7",
+    "signature": "3c73766720786d6c6e733d22"
+  },
+  {
+    "path": "mahybe.com/index.html",
+    "bytes": 45853,
+    "sha256": "7205c210ebc278c2420d915e29452a490666ee9d4b0dd70c8dde3cfdd6290649",
+    "signature": "3c21646f6374797065206874"
+  },
+  {
+    "path": "mahybe.com/projects/bearly-fit.html",
+    "bytes": 19175,
+    "sha256": "a93fe2c5eb5a209cd05f6c7fe740e3fc1727f34f98071532cda2839ae9b46e8f",
+    "signature": "3c21646f6374797065206874"
+  },
+  {
+    "path": "mahybe.com/projects/daily-diamond.html",
+    "bytes": 18928,
+    "sha256": "652fbd90e4c14d89f44ffefa22266c2ae61ee94c5c2ca376b0a840f61124b352",
+    "signature": "3c21646f6374797065206874"
+  },
+  {
+    "path": "mahybe.com/projects/sosa.html",
+    "bytes": 20192,
+    "sha256": "273e41854ed0db15e1137567f7288ab83f298d2b522d71c98f55c5b8b9060ce7",
+    "signature": "3c21646f6374797065206874"
+  },
+  {
+    "path": "mahybe.com/projects.html",
+    "bytes": 40330,
+    "sha256": "d1a5fe68716056667104fc48a263c12cc6580bcdaffd5e7c00063aa4f6016f77",
+    "signature": "3c21646f6374797065206874"
+  },
+  {
+    "path": "mahybe.com/resume.html",
+    "bytes": 24481,
+    "sha256": "ba450ddc0a86ead31fa99a67ffbf550f60ed40d93395ccc73b8e9fa727da8b08",
+    "signature": "3c21646f6374797065206874"
+  },
+  {
+    "path": "mahybe.com/webmanifest.json",
+    "bytes": 341,
+    "sha256": "e92b047bef28ba9e5d2831b4bdeb60e8e8b8765c65eee49fbd26dca2adc34bc1",
+    "signature": "7b0a20202273686f72745f6e"
+  }
+]
