@@ -553,7 +553,9 @@
       "image": "/assets/bearly-thumb-BE-iau_I.png",
       "alt": "The bearly.fit home page in a browser",
       "caption": "bearly.fit - press to enlarge",
-      "goals": []
+      "goals": [],
+      "imageWidth": 1280,
+      "imageHeight": 720
     },
     {
       "slug": "sosa",
@@ -867,7 +869,9 @@
           "title": "Social Good",
           "text": "I want the platform / app to use people's engagement as an incentive for charity drives, donations and doing things like planting trees."
         }
-      ]
+      ],
+      "imageWidth": 1280,
+      "imageHeight": 720
     },
     {
       "slug": "daily-diamond",
@@ -1152,7 +1156,9 @@
       "image": "/assets/diamond-thumb-DIQJI4lW.png",
       "alt": "The daily-diamond.com home page in a browser",
       "caption": "daily-diamond.com, 2014 - press to enlarge",
-      "goals": []
+      "goals": [],
+      "imageWidth": 1280,
+      "imageHeight": 720
     }
   ]
 }

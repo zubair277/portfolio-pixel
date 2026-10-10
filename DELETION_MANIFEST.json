@@ -1,5 +1,5 @@
 {
-  "status": "PROPOSED_ONLY_NO_DELETIONS_APPROVED",
+  "status": "APPROVED_D01_D02_D03_COMPLETED",
   "root": "/Users/zubair/Desktop/mahybe-clone",
   "candidates": [
     {
@@ -8,7 +8,12 @@
       "kind": "generated",
       "bytes_at_audit": 239999238,
       "reason": "Generated development/production build files and caches; recreated by npm run dev/build. Stop servers first. Does not contain application source.",
-      "approved": false
+      "approved": true,
+      "bytes_after_validation": 262772903,
+      "status": "removed",
+      "bytes_removed": 262802913,
+      "files_removed": 351,
+      "confirmed_absent": true
     },
     {
       "id": "D02",
@@ -16,7 +21,13 @@
       "kind": "generated",
       "bytes_at_audit": 124387,
       "reason": "Ignored incremental TypeScript cache; recreated by npm run typecheck.",
-      "approved": false
+      "approved": true,
+      "bytes_after_validation": 125562,
+      "sha256_after_validation": "2cb31fc6ffa79fa481efe79131069e40b9177c9f5d33a6974337e09732ef8b48",
+      "status": "removed",
+      "bytes_removed": 125562,
+      "files_removed": 1,
+      "confirmed_absent": true
     },
     {
       "id": "D03",
@@ -24,7 +35,13 @@
       "kind": "duplicate-document",
       "bytes_at_audit": 10129,
       "reason": "Byte-identical to modern-app/RECONSTRUCTION.md; application README links to the retained app-local copy. Earlier chat links to the root copy will stop resolving.",
-      "approved": false
+      "approved": true,
+      "bytes_after_validation": 10129,
+      "sha256_after_validation": "ab73f1445b76e79fbc78124683729ee7c549173172e08eb798504a71d529a18c",
+      "status": "removed",
+      "bytes_removed": 10129,
+      "files_removed": 1,
+      "confirmed_absent": true
     }
   ],
   "deferred_reference_paths": [
@@ -42,5 +59,9 @@
     "modern-app/package-lock.json",
     "modern-app/RECONSTRUCTION.md"
   ],
-  "note": "Deletion requires explicit user approval of candidate IDs. Original references are deferred until browser/network/offline verification is complete. Generated-directory sizes are audit snapshots and may change during builds."
+  "note": "D01-D03 removed after confirming the development server was already stopped. No additional deletion authorized. Original reference files retained pending complete browser verification and separate approval.",
+  "checkpoint": "4fe252ddece6273845ca9a15be017e9a6bbb58fc",
+  "verification": "After deletion: existing export/resource verification and OS-blocked production HTTP tests passed without rebuild. All 17,725 protected files unchanged; checkpoint retained.",
+  "approval": "User explicitly approved D01, D02 and D03 in the follow-up request; no other deletions authorized.",
+  "bytes_removed_total": 262938604
 }

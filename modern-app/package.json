@@ -3,13 +3,17 @@
   "version": "1.0.0",
   "private": true,
   "scripts": {
-    "dev": "next dev --webpack --hostname 127.0.0.1",
-    "build": "next build --webpack",
+    "dev": "NEXT_TELEMETRY_DISABLED=1 next dev --webpack --hostname 127.0.0.1",
+    "build": "NEXT_TELEMETRY_DISABLED=1 next build --webpack",
     "start": "node scripts/serve.mjs",
     "typecheck": "tsc --noEmit",
     "test": "node --import tsx scripts/test-interactions.tsx",
     "verify": "node scripts/verify-local.mjs",
-    "format": "prettier --write app components scripts lib"
+    "format": "prettier --write app components scripts lib",
+    "test:local": "node scripts/test-local.mjs",
+    "test:offline": "node scripts/test-offline.mjs",
+    "test:browser": "node scripts/test-browser.mjs",
+    "test:gallery": "node --import tsx scripts/test-gallery-browser.mjs"
   },
   "dependencies": {
     "lucide-react": "^0.468.0",
@@ -25,10 +29,14 @@
     "@types/react": "^19.0.0",
     "@types/react-dom": "^19.0.0",
     "jsdom": "^30.1.2",
+    "playwright": "^1.56.1",
     "prettier": "^3.9.9",
     "tailwindcss": "^4.0.0",
     "tsx": "^4.23.15",
     "typescript": "^5.0.0"
   },
-  "type": "module"
+  "type": "module",
+  "engines": {
+    "node": "^22.22.2 || ^24.15.0 || >=26.0.0"
+  }
 }

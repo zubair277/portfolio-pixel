@@ -1,7 +1,8 @@
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import data from "../../../lib/content.json";
-import { Sprite, Screenshot } from "../../../components/Content";
+import { Sprite } from "../../../components/Sprite";
+import { Screenshot } from "../../../components/Content";
 export function generateStaticParams() {
   return data.projects.map(({ slug }) => ({ slug }));
 }

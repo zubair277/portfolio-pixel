@@ -1,6 +1,6 @@
 import Link from "next/link";
 import data from "../../lib/content.json";
-import { Sprite } from "../../components/Content";
+import { Sprite } from "../../components/Sprite";
 export const metadata = { title: "Projects" };
 export default function Projects() {
   return (

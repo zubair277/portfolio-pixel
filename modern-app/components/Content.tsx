@@ -1,34 +1,10 @@
 "use client";
-import { useEffect, useId, useRef, useState, type CSSProperties } from "react";
-import Link from "next/link";
+import { useEffect, useId, useRef, useState } from "react";
 import { createPortal } from "react-dom";
 import { AnimatePresence, motion, useReducedMotion } from "motion/react";
 import data from "../lib/content.json";
-export type Project = (typeof data.projects)[number];
-export function Sprite({
-  project,
-  cell = 4,
-}: {
-  project: Project;
-  cell?: number;
-}) {
-  return (
-    <span
-      aria-hidden="true"
-      className="sprite"
-      style={{ "--sprite-cell": `${cell}px` } as CSSProperties}
-    >
-      {project.pixels.map((color, i) => (
-        <span key={i} style={{ background: color }} />
-      ))}
-    </span>
-  );
-}
-export function Recommendation({
-  item,
-}: {
-  item: (typeof data.recommendations)[number];
-}) {
+import type { Project, RecommendationData, RoleData } from "../lib/content";
+export function Recommendation({ item }: { item: RecommendationData }) {
   const [open, setOpen] = useState(false);
   const id = useId();
   return (
@@ -130,7 +106,7 @@ export function Resume() {
           ? `${roles.length} of ${data.roles.length} roles used ${picked.join(" / ").toUpperCase()}`
           : "Filter by tech (pick as many as you like):"}
       </p>
-      <div className="chips flex flex-wrap gap-2 pb-4 mb-4">
+      <div className="chips flex flex-wrap gap-2 pb-6">
         {filters.map((filter) => (
           <button
             key={filter}
@@ -142,7 +118,13 @@ export function Resume() {
           </button>
         ))}
         {picked.length > 0 && (
-          <button className="clear" onClick={() => setPicked([])}>
+          <button
+            className="clear"
+            onClick={() => {
+              setPicked([]);
+              document.getElementById("main-content")?.scrollTo(0, 0);
+            }}
+          >
             Clear
           </button>
         )}
@@ -161,11 +143,11 @@ export function Resume() {
     </div>
   );
 }
-function Role({ role }: { role: (typeof data.roles)[number] }) {
+function Role({ role }: { role: RoleData }) {
   const [open, setOpen] = useState(false);
   const id = useId();
   return (
-    <li className="entry py-4">
+    <li className="entry py-6">
       <div>
         <span>
           <span aria-hidden="true" className="logo-placeholder" />
@@ -178,10 +160,10 @@ function Role({ role }: { role: (typeof data.roles)[number] }) {
       </div>
       <p>{role.title}</p>
       <p>
-        {role.description.replace(/\s*Read more\.\.\.$/, "")}{" "}
+        {role.description.replace(/\s*Read more\.\.\.$/, "")}
         {role.details.length > 0 && (
           <button
-            className="toggle inline"
+            className="toggle inline ml-2"
             aria-expanded={open}
             aria-controls={id}
             aria-label={`Show highlights for ${role.company}`}
@@ -213,7 +195,14 @@ export function Screenshot({ project }: { project: Project }) {
     const scroller = document.getElementById("main-content");
     const overflow = scroller?.style.overflow;
     if (scroller) scroller.style.overflow = "hidden";
-    close.current?.focus();
+    const mobile = window.matchMedia("(max-width: 575.98px)").matches;
+    const bodyOverflow = document.body.style.overflow;
+    const htmlOverflow = document.documentElement.style.overflow;
+    if (mobile) {
+      document.body.style.overflow = "hidden";
+      document.documentElement.style.overflow = "hidden";
+    }
+    close.current?.focus({ preventScroll: true });
     function key(e: KeyboardEvent) {
       if (e.key === "Escape") setOpen(false);
       if (e.key === "Tab") {
@@ -225,7 +214,11 @@ export function Screenshot({ project }: { project: Project }) {
     return () => {
       document.removeEventListener("keydown", key);
       if (scroller) scroller.style.overflow = overflow ?? "";
-      trigger.current?.focus();
+      if (mobile) {
+        document.body.style.overflow = bodyOverflow;
+        document.documentElement.style.overflow = htmlOverflow;
+      }
+      trigger.current?.focus({ preventScroll: true });
     };
   }, [open]);
   return (
@@ -236,7 +229,13 @@ export function Screenshot({ project }: { project: Project }) {
         onClick={() => setOpen(true)}
         aria-label={`Enlarge ${project.name} screenshot`}
       >
-        <img src={project.image} alt={project.alt} loading="lazy" />
+        <img
+          src={project.image}
+          alt={project.alt}
+          width={project.imageWidth}
+          height={project.imageHeight}
+          loading="lazy"
+        />
         <span>{project.caption}</span>
       </button>
       {typeof document !== "undefined" &&

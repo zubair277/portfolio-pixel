@@ -78,11 +78,11 @@ Complete file inventory and SHA-256 hashes are in `modern-app/lib/reference-inve
 - [x] Run automated DOM interaction checks.
 - [x] Verify every exported route and referenced local asset.
 - [x] Run the development server and check local HTTP responses.
-- [ ] Perform browser screenshot comparison and desktop/tablet/mobile visual QA (no browser connection available in this session).
+- [x] Perform standalone Playwright/Chromium screenshot comparisons at five widths and desktop/mobile interactions with external HTTP blocked.
 
 ## Known differences and verification limits
 
-The missing logos and full-resolution screenshots cannot be recreated exactly from the supplied download. The thumbnail content is preserved. The optional disabled live integration is omitted to keep essential functionality local. Loading/boot behavior and CSS timing are reconstructed from the JavaScript, but actual browser paint, audio decoding, scroll dragging, hover rendering and responsive pixel alignment require browser QA. Motion fades the loading/lightbox overlays over 100/150ms; the recorded reference toggles those overlays directly. The unavailable OG image and unused manifest icons are not referenced by the rebuilt pages. New clean routes replace HTTrack's `.html` links.
+The missing logos and full-resolution screenshots cannot be recreated exactly from the supplied download. The thumbnail content is preserved. The optional disabled live integration is omitted to keep essential functionality local. Loading/boot behavior and CSS timing are reconstructed from the JavaScript, and actual browser rendering, audio decoding, pointer dragging, hover/focus and responsive layout were verified using Chromium. Motion fades the loading/lightbox overlays over 100/150ms; the recorded reference toggles those overlays directly. The unavailable OG image and unused manifest icons are not referenced by the rebuilt pages. New clean routes replace HTTrack's `.html` links. Minor mobile footer wrapping and cumulative spacing remain different: full-page captures are 7–62px shorter at 390/320px; dimensions are recorded in `browser-results/final/pixel-comparison.json`.
 
 The production export runs without internet after dependencies have been installed and the build completed. It must be served over local HTTP, rather than opened using `file://`, so Next navigation and module assets work.
 
@@ -96,4 +96,23 @@ The production export runs without internet after dependencies have been install
 - Production HTTP: all seven pages returned 200; audio range returned 206 with the expected 100 bytes; unknown route returned themed 404.
 - Content comparison against downloaded HTML: every original heading, paragraph and recommendation text block appears in the corresponding exported page (121 blocks in total).
 - Original download integrity: all 40 reference files match the SHA-256 inventory after implementation.
-- Browser screenshots/responsive visual inspection: not performed because the browser runtime reported no available browser connections. DOM tests do not verify visual layout, audio decoding or pointer dragging.
+- Browser verification: 71 checks passed using Chromium 153.0.8010.12; all seven routes compared at 1440, 1024, 768, 390 and 320px. Desktop/mobile interaction runs passed with external HTTP blocked, including real audio playback, visible lightbox images and rendered local PDF. Final evidence is in `browser-results/final/`; workspace removal audit documents missing-asset differences.
+- Browser QA fixes: reference paragraph/control spacing and pixel music symbols restored; local favicon redirect added; mobile lightbox confined to viewport with scroll lock and focus preservation.
+- Original files remain intact; H01–H08 removal awaits explicit approval. Production rebuilt necessarily for these fixes; `.next` regenerated, root `tsconfig.tsbuildinfo` remains absent.
+
+## BEST CLICKS extension
+
+- [x] Static `/clicks` route; shared HOME / RESUME / PROJECTS / CLICKS / HIRE ME navigation and existing CRT shell.
+- [x] BEST_CLICKS.EXE heading, required subtitle, themed empty state and responsive 3/2/1-column gallery using internal scrolling.
+- [x] Typed local photograph metadata and public Cloudinary cloud-name configuration; URL generation with thumbnail/viewer transformations and automatic format/quality.
+- [x] Lazy thumbnails, reserved frames, independent loading/failure placeholders and explicit offline notice.
+- [x] Reusable retro dialog: fullscreen viewer, previous/next, keyboard navigation, Escape/backdrop/button closure, focus containment/restoration and background scroll lock.
+- [x] Resource checks allow intentional Cloudinary image delivery only on `/clicks`; other external runtime resources remain rejected.
+
+No real cloud name or photo IDs were supplied, so production remains empty. Populated-gallery verification uses controlled geometric image fixtures, not invented portfolio photos. Cloudinary photo delivery requires internet; no offline image caching is claimed. Configuration and maintenance instructions are in README.md. Existing local asset omissions recorded above are unchanged by this extension.
+
+### Extension verification — 2026-10-10
+
+TypeScript, existing DOM tests, production static build, export resource checks and OS-blocked offline HTTP checks passed. Chromium passed 76 route/regression checks and 20 populated-gallery fixture checks with no unexpected browser errors. All eight routes were checked at 1440, 1024, 768, 390 and 320px. Gallery fixtures also exercised server rendering and hydration, including images that complete or fail before hydration. Existing audio decoding, local PDF rendering, boot/loading animations, project viewers, filters, disclosures and scrolling passed with external HTTP allowed and blocked.
+
+Evidence: `browser-results/clicks/results.json` and `browser-results/gallery/results.json`, with corresponding screenshots. Earlier browser/deletion evidence remains retained. No new dependencies, existing asset deletions or framework changes were needed. Live Cloudinary delivery remains unverified until real public IDs and a cloud name are configured.

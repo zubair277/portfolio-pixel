@@ -19,7 +19,7 @@ const types = {
   ".ogg": "audio/ogg",
   ".m4a": "audio/mp4",
 };
-createServer((req, res) => {
+const server = createServer((req, res) => {
   let pathname;
   try {
     pathname = decodeURIComponent(
@@ -27,6 +27,12 @@ createServer((req, res) => {
     );
   } catch {
     res.writeHead(400);
+    res.end();
+    return;
+  }
+  // Chromium’s built-in PDF viewer requests this conventional icon path.
+  if (pathname === "/favicon.ico") {
+    res.writeHead(302, { Location: "/icon.svg" });
     res.end();
     return;
   }
@@ -74,8 +80,10 @@ createServer((req, res) => {
   res.setHeader("Content-Length", size);
   if (req.method === "HEAD") res.end();
   else createReadStream(file).pipe(res);
-}).listen(Number(process.env.PORT ?? 3000), "127.0.0.1", () =>
-  console.log(
-    `Local production site: http://127.0.0.1:${process.env.PORT ?? 3000}`,
-  ),
-);
+});
+server.listen(Number(process.env.PORT ?? 3000), "127.0.0.1", () => {
+  const address = server.address();
+  const port =
+    typeof address === "object" && address ? address.port : process.env.PORT;
+  console.log(`Local production site: http://127.0.0.1:${port}`);
+});

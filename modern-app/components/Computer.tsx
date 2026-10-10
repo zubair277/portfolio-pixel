@@ -9,24 +9,17 @@ import {
   type CSSProperties,
 } from "react";
 import { AnimatePresence, motion, useReducedMotion } from "motion/react";
-import { Play, Square } from "lucide-react";
 import { Boot } from "./Boot";
 import { useLoadingSound } from "./useLoadingSound";
-const tabs = [
-  ["/", "HOME", "#AAFFEE"],
-  ["/resume", "RESUME", "#DD8855"],
-  ["/projects", "PROJECTS", "#EEEE77"],
-  ["/hire", "HIRE ME", "#AAFF66"],
-];
-const socials = [
-  ["Github", "https://github.com/JamesMahy"],
-  ["LinkedIn", "https://www.linkedin.com/in/james-mahy/"],
-  ["Twitch", "https://twitch.tv/mahybe"],
-  ["Substack", "https://mahybe.substack.com/"],
-  ["Bluesky", "https://bsky.app/profile/mahybe.com"],
-];
+import {
+  getProgram,
+  isActiveTab,
+  normalizePath,
+  socials,
+  tabs,
+} from "../lib/programs";
 export function Computer({ children }: { children: React.ReactNode }) {
-  const path = usePathname();
+  const path = normalizePath(usePathname());
   const reduced = useReducedMotion();
   const main = useRef<HTMLElement>(null);
   const trough = useRef<HTMLDivElement>(null);
@@ -99,28 +92,13 @@ export function Computer({ children }: { children: React.ReactNode }) {
     setPlaying(false);
     setAudioStatus("Stopped");
   }
-  const bytes: Record<string, number> = {
-    "/": 0,
-    "/resume": 17408,
-    "/projects": 7168,
-    "/hire": 3072,
-    "/projects/bearly-fit": 11264,
-    "/projects/sosa": 13312,
-    "/projects/daily-diamond": 9216,
-  };
-  const file =
-    path === "/"
-      ? "JAMES"
-      : path === "/hire"
-        ? "HIRE.ME"
-        : (path.split("/").pop()?.toUpperCase().replaceAll("-", ".") ??
-          "NOT.FOUND");
+  const { file, bytes } = getProgram(path);
   return (
     <>
       <a href="#main-content" className="skipLink">
         Skip to main content
       </a>
-      <div className="outer">
+      <div className={`outer${path === "/clicks" ? " clicks-program" : ""}`}>
         <div className="limiter">
           <div className="case">
             <div className="bezel">
@@ -132,15 +110,9 @@ export function Computer({ children }: { children: React.ReactNode }) {
                         key={href}
                         href={href}
                         aria-current={
-                          href === "/"
-                            ? path === "/"
-                              ? "page"
-                              : undefined
-                            : path.startsWith(href)
-                              ? "page"
-                              : undefined
+                          isActiveTab(path, href) ? "page" : undefined
                         }
-                        className={`flex items-center justify-center ${href === "/" ? (path === "/" ? "active" : "") : path.startsWith(href) ? "active" : ""}`}
+                        className={`flex items-center justify-center ${isActiveTab(path, href) ? "active" : ""}`}
                         style={{ "--tab-accent": color } as CSSProperties}
                       >
                         <span aria-hidden="true" />
@@ -219,7 +191,7 @@ export function Computer({ children }: { children: React.ReactNode }) {
                     </div>
                   </div>
                   <div className="status-bar flex flex-wrap justify-between">
-                    <span>{38911 - (bytes[path] ?? 0)} basic bytes free</span>
+                    <span>{38911 - bytes} basic bytes free</span>
                     <nav
                       aria-label="Elsewhere"
                       className="links flex flex-wrap"
@@ -277,11 +249,10 @@ export function Computer({ children }: { children: React.ReactNode }) {
                   aria-hidden="true"
                 />
                 <button className="key" onClick={play}>
-                  <Play size={10} fill="currentColor" aria-hidden="true" /> Play
+                  <span aria-hidden="true">▶</span> Play
                 </button>
                 <button className="key" onClick={stop}>
-                  <Square size={10} fill="currentColor" aria-hidden="true" />{" "}
-                  Stop
+                  <span aria-hidden="true">■</span> Stop
                 </button>
                 <span
                   className={`meter ${playing ? "on" : ""}`}
