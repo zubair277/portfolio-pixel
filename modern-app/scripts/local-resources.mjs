@@ -1,16 +1,18 @@
+import { readFileSync } from "node:fs";
 import assert from "node:assert/strict";
 import { JSDOM } from "jsdom";
 import { isCloudinaryImageUrl } from "../lib/cloudinary-policy.mjs";
 
+const content = JSON.parse(
+  readFileSync(new URL("../lib/content.json", import.meta.url), "utf8"),
+);
 export const routes = [
   "",
   "resume",
   "clicks",
   "hire",
   "projects",
-  "projects/bearly-fit",
-  "projects/sosa",
-  "projects/daily-diamond",
+  ...content.projects.map((project) => `projects/${project.slug}`),
 ];
 
 /** Collect resources that load automatically; external navigation remains allowed. */

@@ -2,7 +2,7 @@
 import { useEffect, useId, useRef, useState } from "react";
 import { createPortal } from "react-dom";
 import { AnimatePresence, motion, useReducedMotion } from "motion/react";
-import data from "../lib/content.json";
+import data from "../lib/content";
 import type { Project, RecommendationData, RoleData } from "../lib/content";
 export function Recommendation({ item }: { item: RecommendationData }) {
   const [open, setOpen] = useState(false);
@@ -33,23 +33,7 @@ export function Recommendation({ item }: { item: RecommendationData }) {
     </li>
   );
 }
-const filters = [
-  "Typescript",
-  "JavaScript",
-  "PHP",
-  "Kotlin",
-  "Swift",
-  "Objective-C",
-  "Java",
-  "C#",
-  "React",
-  "React Native",
-  "Node",
-  "NestJS",
-  "Laravel",
-  "AWS",
-  "Azure",
-];
+const filters = data.filters;
 const aliases: Record<string, string[]> = {
   Node: ["node", "nodejs", "express", "nestjs", "socket io", "lambdas"],
   React: ["react", "reactjs", "react dom"],
@@ -100,10 +84,10 @@ export function Resume() {
   }
   return (
     <div>
-      <h1 className="visually-hidden">Work history</h1>
+      <h1 className="visually-hidden">Skills and project experience</h1>
       <p className="filter-note mb-2" role="status">
         {picked.length
-          ? `${roles.length} of ${data.roles.length} roles used ${picked.join(" / ").toUpperCase()}`
+          ? `${roles.length} of ${data.roles.length} entries include ${picked.join(" / ").toUpperCase()}`
           : "Filter by tech (pick as many as you like):"}
       </p>
       <div className="chips flex flex-wrap gap-2 pb-6">
@@ -136,8 +120,14 @@ export function Resume() {
       </ul>
       {!roles.length && <p className="empty">No matching roles.</p>}
       <p className="mt-4">
-        <a className="download" href="/cv/james-mahy-cv.pdf">
-          Download the full CV (PDF)
+        <a
+          className="download"
+          role="link"
+          aria-disabled="true"
+          tabIndex={0}
+          title="CV PDF not yet supplied"
+        >
+          CV pending (PDF not yet supplied)
         </a>
       </p>
     </div>
@@ -151,9 +141,6 @@ function Role({ role }: { role: RoleData }) {
       <div>
         <span>
           <span aria-hidden="true" className="logo-placeholder" />
-          {role.company === "Cevo Studios & Media Cake" && (
-            <span aria-hidden="true" className="logo-placeholder" />
-          )}
           <h2>{role.company}</h2>
         </span>
         <span>{role.date}</span>

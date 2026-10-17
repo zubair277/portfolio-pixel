@@ -1,0 +1,67 @@
+{
+  "source": "https://www.sayedzubair.com/",
+  "retrieved": "2026-10-10T11:18:56.156Z",
+  "htmlSha256": "a5476478cb790b99ed94318e4adfe646e21a866a4be47b47aaa00d5336aa6869",
+  "visibleText": "Zubair.HomeAboutSkillsProjectsContactHi, I'm Sayed Zubair. Full Stack Developer and AI Enthusiast.I build web apps and digital experiences.A developer who loves turning ideas into real products and solving problems that matter.View my work →Let's connect →Scroll downABOUT MEI'm a developer who loves turning ideasinto real world products. I enjoy buildingscalable web apps, exploring AI, andlearning new tech every single day.⌖ Goa, Indiaϟ 24/7 Learner☕ Coffee AddictWHAT I DOFull StackDevelopmentBuilding robust, scalable and performant web applications end-to-end.AI Integrations& AutomationIntegrating AI into products and automating workflows to save time.Product ThinkingI love solving real user problems and building products that matter.</>Clean Code& Best PracticesWriting maintainable, clean and efficient code that stands the test of time.MY SKILLSThe technologies, tools and concepts I useto build products and solve problems.LANGUAGESJavaScriptTypeScriptPythonC++HTMLCSSSQLFRONTENDReact.jsAngular 17Next.jsTailwind CSSSassState Management (NgRx)Responsive DesignUI/UX ImplementationBACKEND & APIsNode.jsExpress.jsNestJSFastAPIFlaskREST APIsRESTful API DesignGemini APIAuthentication & AuthorizationJWT AuthenticationRole-Based Access ControlDATABASESPostgreSQLMySQLMongoDBFirebaseSupabaseDatabase DesignRelational Data ModelingSQL OptimizationAI, ML & DATAAI PipelinesMachine LearningFeature EngineeringModel EvaluationData AnalysisData VisualizationNumPyPandasOpenCVScikit-learnStreamlitTOOLS & ENGINEERINGGit Version ControlGitHubDockerPostmanAgile DevelopmentCode ReviewsComponent-Based ArchitectureDebuggingProduction Bug FixingPROJECTS I'VE BUILTA few projects that turned ideas into real-world solutions.Each one taught me something new.Building. Learning.Shipping. Iterating.01NotifyIQSaaS PlatformReal-time notification intelligence dashboard with geolocation, smart filters and team alerts.React • Node.js • PostgreSQL • WebSocket • Tailwind CSS02Lost & FoundWeb ApplicationHelping people find lost items using maps, categories and real-time updates.HTML • CSS • JavaScript • Firebase • Google Maps API03Career Path VisualizerCareer / Education PlatformIndustry SponsoredAn industry-sponsored platform that helps users visualize career paths, explore roles and understand the skills needed to reach their goals.Angular 17 • TypeScript • NestJS • MySQL • NgRx • Tailwind CSS04Solar CRM HubSolar CRM / Admin DashboardClient ProjectA CRM and administration platform for a solar installation business to manage customers, projects, installations and solar operations.React • Node.js • MySQL • Cloudinary • Leaflet05AITDUniversity WebsiteUniversity WebsiteA modern university website for presenting academic programs, departments, campus information and institutional content.React.js • Node.js • MySQL • Cloudinary06DeblurAIRestaurant Rewards AppMobile ApplicationA mobile-first restaurant rewards experience designed to help customers discover offers, earn rewards and engage with restaurants.React Native • Node.js • Express.js • AWSGET IN TOUCHHave a project in mind, a question, or justwant to say hi? I'd love to hear from you! ♡Emailsayedzubair0304004@gmail.comLocationGoa, IndiaSocialsGitHub  •  LinkedIn  •  XLet's buildsomethingamazing!⌁  ⌁Your NameEmail AddressMessageSend Message →",
+  "projects": [
+    {
+      "name": "NotifyIQ",
+      "summary": "Real-time notification intelligence dashboard with geolocation, smart filters and team alerts.",
+      "category": "SaaS Platform",
+      "tech": "React • Node.js • PostgreSQL • WebSocket • Tailwind CSS",
+      "illustration": "/_next/static/immutable/media/notifyiq.0logivdaxq88s.png"
+    },
+    {
+      "name": "Lost & Found",
+      "summary": "Helping people find lost items using maps, categories and real-time updates.",
+      "category": "Web Application",
+      "tech": "HTML • CSS • JavaScript • Firebase • Google Maps API",
+      "illustration": "/_next/static/immutable/media/lostandfound.1h-z4_l0h2pt9.png"
+    },
+    {
+      "name": "Career Path Visualizer",
+      "summary": "An industry-sponsored platform that helps users visualize career paths, explore roles and understand the skills needed to reach their goals.",
+      "category": "Career / Education Platform",
+      "tech": "Angular 17 • TypeScript • NestJS • MySQL • NgRx • Tailwind CSS",
+      "illustration": "/_next/static/immutable/media/careerpath.0rp9aomnlusx6.png"
+    },
+    {
+      "name": "Solar CRM Hub",
+      "summary": "A CRM and administration platform for a solar installation business to manage customers, projects, installations and solar operations.",
+      "category": "Solar CRM / Admin Dashboard",
+      "tech": "React • Node.js • MySQL • Cloudinary • Leaflet",
+      "illustration": "/_next/static/immutable/media/solarace.1cgoe5cvshccr.png"
+    },
+    {
+      "name": "AITD",
+      "summary": "A modern university website for presenting academic programs, departments, campus information and institutional content.",
+      "category": "University Website",
+      "tech": "React.js • Node.js • MySQL • Cloudinary",
+      "illustration": "/_next/static/immutable/media/aitd.35z-xvvgk5zs9.png"
+    },
+    {
+      "name": "DeblurAI",
+      "summary": "A mobile-first restaurant rewards experience designed to help customers discover offers, earn rewards and engage with restaurants.",
+      "category": "Restaurant Rewards App",
+      "tech": "React Native • Node.js • Express.js • AWS",
+      "illustration": "/_next/static/immutable/media/deblur.0ipjroc_2t66j.png"
+    }
+  ],
+  "links": [
+    "about:blank#home",
+    "about:blank#home",
+    "about:blank#about",
+    "about:blank#skills",
+    "about:blank#projects",
+    "about:blank#contact",
+    "about:blank#projects",
+    "about:blank#contact",
+    "https://github.com/zubair277",
+    "https://www.linkedin.com/in/sayed-zubair/",
+    "https://x.com/zubaiir07",
+    "mailto:sayedzubair0304004@gmail.com",
+    "https://github.com/zubair277",
+    "https://www.linkedin.com/in/sayed-zubair/",
+    "https://x.com/zubaiir07"
+  ]
+}

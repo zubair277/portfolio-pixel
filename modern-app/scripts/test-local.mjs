@@ -85,7 +85,7 @@ try {
   assert.equal(missing.status, 404);
   assert.ok((await missing.text()).includes("?File not found error"));
   console.log(
-    `PASS: eight production pages (optional Cloudinary images excluded from offline HTTP checks), ${fetched.size} HTTP resources, audio byte ranges and themed 404.`,
+    `PASS: ${routes.length} production pages (optional Cloudinary images excluded from offline HTTP checks), ${fetched.size} HTTP resources, audio byte ranges and themed 404.`,
   );
   console.log(
     "Scope: static HTTP/resource checks; browser JavaScript, visual layout and media decoding are not exercised.",

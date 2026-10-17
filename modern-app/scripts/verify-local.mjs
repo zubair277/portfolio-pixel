@@ -47,5 +47,5 @@ assert.deepEqual(
   "Public assets not reached from markup, content or styles",
 );
 console.log(
-  `PASS: eight exported routes (gallery Cloudinary images allowed explicitly); ${used.size} local resources/links; every public asset used; no unexpected remote runtime resources, CSS imports or embeds.`,
+  `PASS: ${routes.length} exported routes (gallery Cloudinary images allowed explicitly); ${used.size} local resources/links; every public asset used; no unexpected remote runtime resources, CSS imports or embeds.`,
 );

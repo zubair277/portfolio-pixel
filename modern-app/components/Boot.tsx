@@ -5,7 +5,7 @@ export function Boot({ file, onDone }: { file: string; onDone: () => void }) {
   useEffect(() => {
     const program = [
       "",
-      "    **** MAHY-64 BASIC V2.6 ****",
+      "    **** ZUBAIR-64 BASIC V2.6 ****",
       "",
       " 64K RAM SYSTEM  38911 BASIC BYTES FREE",
       "",

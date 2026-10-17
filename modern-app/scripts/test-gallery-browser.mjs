@@ -46,7 +46,11 @@ const galleryMarkup = renderToString(
     photos,
   }),
 );
+// This harness strips Next's shell scripts and hydrates only the gallery below.
+// Supply the known /clicks host context explicitly; the real Computer applies
+// this class after hydration, covered by test-computer-hydration and browser tests.
 const fixture = originalHtml
+  .replace('class="outer"', 'class="outer clicks-program"')
   .replace(
     /(<main\b[^>]*>)[\s\S]*?(<\/main>)/,
     (_, open, close) => open + galleryMarkup + close,

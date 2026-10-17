@@ -45,7 +45,7 @@ Object.defineProperty(dom.window.HTMLElement.prototype, "scrollTo", {
 });
 const { Resume, Recommendation, Screenshot } =
   await import("../components/Content");
-const data = (await import("../lib/content.json")).default;
+const data = (await import("../lib/content")).default;
 const mount = document.getElementById("test")!;
 const root = createRoot(mount);
 const click = async (el: Element) => {
@@ -54,20 +54,25 @@ const click = async (el: Element) => {
   });
 };
 await act(async () => root.render(<Resume />));
-assert.equal(mount.querySelectorAll(".entry").length, 12);
+assert.equal(
+  mount.querySelector("a.download")?.getAttribute("aria-disabled"),
+  "true",
+);
+assert.equal(mount.querySelector("a.download")?.getAttribute("href"), null);
+assert.equal(mount.querySelectorAll(".entry").length, data.roles.length);
 await click(
   [...mount.querySelectorAll(".chips button")].find(
-    (el) => el.textContent === "Kotlin",
+    (el) => el.textContent === "Python",
   )!,
 );
-assert.equal(mount.querySelectorAll(".entry").length, 2);
+assert.equal(mount.querySelectorAll(".entry").length, 1);
 assert.equal(
   mount.querySelector(".chips button.active")?.getAttribute("aria-pressed"),
   "true",
 );
 await click(
   [...mount.querySelectorAll(".chips button")].find(
-    (el) => el.textContent === "PHP",
+    (el) => el.textContent === "React",
   )!,
 );
 assert.ok(
@@ -81,7 +86,7 @@ assert.equal(
   beforeClear + 1,
   "Clearing filters resets the scroller",
 );
-assert.equal(mount.querySelectorAll(".entry").length, 12);
+assert.equal(mount.querySelectorAll(".entry").length, data.roles.length);
 const more = mount.querySelector(".entry .toggle")!;
 await click(more);
 assert.equal(more.getAttribute("aria-expanded"), "true");
@@ -113,9 +118,9 @@ for (const path of [
   "/resume",
   "/projects",
   "/hire",
-  "/projects/bearly-fit",
-  "/projects/sosa",
-  "/projects/daily-diamond",
+  "/projects/notifyiq",
+  "/projects/solar-crm-hub",
+  "/projects/aitd",
 ]) {
   assert.deepEqual(
     getProgram(path),
@@ -126,7 +131,7 @@ for (const path of [
 assert.equal(getProgram("/resume/").bytes, 17408);
 assert.equal(getProgram("/hire/").file, "HIRE.ME");
 assert.equal(getProgram("/missing/").file, "NOT.FOUND");
-assert.equal(isActiveTab("/projects/sosa/", "/projects"), true);
+assert.equal(isActiveTab("/projects/solar-crm-hub/", "/projects"), true);
 assert.equal(isActiveTab("/projects-other", "/projects"), false);
 const { documentResources, cssResources } =
   await import("./local-resources.mjs");
@@ -158,7 +163,7 @@ assert.throws(
 );
 assert.equal(
   documentResources(
-    '<a href="https://github.com/JamesMahy">Github</a>',
+    '<a href="https://github.com/zubair277">Github</a>',
     "http://localhost/",
   ).size,
   0,

@@ -1,0 +1,611 @@
+{
+  "schemaVersion": 1,
+  "approvedOn": "2026-10-17",
+  "approval": "User approved the existing personalized website, with zubair 37 casing and unchanged application sources. Baseline captured after a successful production build.",
+  "branding": "zubair 37",
+  "archive": "test-fixtures/approved-personalization/export.tar.gz",
+  "archiveSha256": "15cdaf5054dc3b1e1faeecbf680e4f24f5130f2d0b0d7102de153c51e34e833f",
+  "historicalReference": {
+    "export": "browser-results/personalization-baseline-export",
+    "configuration": "personalization-evidence/ui-baseline.json",
+    "configurationSha256": "76e51ca9cd3de9522b4c471d970ad43ca70bffcab32c7034cca7f2445911382d",
+    "purpose": "Original-owner reference retained unchanged; not the current personalized regression target."
+  },
+  "hashes": {
+    "app/globals.css": "10ec0682711c385093f11741c959d2c238ee73d51ca4186c81970609ed2be299",
+    "components/PhotographyGallery.tsx": "e35d0047de9fb2525b22c7a1e613792172f8daf3444c68d33d666a02819bee71",
+    "components/RetroDialog.tsx": "c70accd08f757c55e93ccfe57897fa2959092add2e7f253fa55f91021bb53487",
+    "lib/gallery.ts": "cbc66e55a5ef6c12b73b84116205b40f8970ff3b3198ab82e7a282c6483e0846",
+    "lib/cloudinary.ts": "ac51fc316f64a4adc354639bf746136b2139b436199881cd76944bcbd8f6d420",
+    "next.config.ts": "68532ee0dba85377780e56afd3d97ae6f8ba0a1dd6fc95e4234bd5b6b66ccb91"
+  },
+  "viewports": [
+    {
+      "width": 1440,
+      "height": 900
+    },
+    {
+      "width": 1024,
+      "height": 900
+    },
+    {
+      "width": 768,
+      "height": 1024
+    },
+    {
+      "width": 390,
+      "height": 844
+    },
+    {
+      "width": 320,
+      "height": 740
+    }
+  ],
+  "routes": [
+    "/",
+    "/resume/",
+    "/projects/",
+    "/hire/",
+    "/clicks/",
+    "/projects/notifyiq/",
+    "/projects/lost-and-found/",
+    "/projects/career-path-visualizer/",
+    "/projects/solar-crm-hub/",
+    "/projects/aitd/",
+    "/projects/deblurai/"
+  ],
+  "files": [
+    {
+      "path": "404/index.html",
+      "bytes": 10061,
+      "sha256": "087f3ba9df24657300729f8bc4f9f51e7607bc1383058d08c95fa84d61fca6b9"
+    },
+    {
+      "path": "404.html",
+      "bytes": 10061,
+      "sha256": "087f3ba9df24657300729f8bc4f9f51e7607bc1383058d08c95fa84d61fca6b9"
+    },
+    {
+      "path": "__next.__PAGE__.txt",
+      "bytes": 11442,
+      "sha256": "cc6562f130dcab8b59292006a6ac32910bc981a2680278ee33bd21a84118c86c"
+    },
+    {
+      "path": "__next._full.txt",
+      "bytes": 11799,
+      "sha256": "1426a5902200d27e958d9dde6f3567c1e2e58168bdbf183d5d1ca092e2181d31"
+    },
+    {
+      "path": "__next._tree.txt",
+      "bytes": 212,
+      "sha256": "79f57f03217b991d0a5171ec951ca21aa7ebbebbccc31d2a90e2cc4c670d2d5b"
+    },
+    {
+      "path": "_next/static/AISgxKpx3hnXgqohG3MrZ/_buildManifest.js",
+      "bytes": 671,
+      "sha256": "71df27fde610f5967a4df5faad9cbf0064c94787b6b4cbb1e8764a974e2a9c93"
+    },
+    {
+      "path": "_next/static/AISgxKpx3hnXgqohG3MrZ/_ssgManifest.js",
+      "bytes": 108,
+      "sha256": "ed7e74764cedd26250ed625206d333bf6a2bc6d906387f715a561ec833d49359"
+    },
+    {
+      "path": "_next/static/chunks/4bd1b696-c7408084347438ae.js",
+      "bytes": 203721,
+      "sha256": "7d5ccf185a6f85ab38ce400a7f10aa0a3496eb4e9aee1e500a85e01c4222fcec"
+    },
+    {
+      "path": "_next/static/chunks/500-fc3b64d9ff4a32a7.js",
+      "bytes": 7642,
+      "sha256": "905bc34977bb55dd8fda0041a3dbe144347dc46e9cd747d71e6b326deb234d7d"
+    },
+    {
+      "path": "_next/static/chunks/794-f6a16fdde17f7dcf.js",
+      "bytes": 242917,
+      "sha256": "2fe157ee446df605229c98bc4509a8017d1028e6c887315e59f3bf1032dc0a4b"
+    },
+    {
+      "path": "_next/static/chunks/905-130418b76104a350.js",
+      "bytes": 124335,
+      "sha256": "963a941133b22274dab91a85d4316bf0a09fff4895b3d703d796603e818a2bea"
+    },
+    {
+      "path": "_next/static/chunks/925-c2b5413fcb978ef1.js",
+      "bytes": 34111,
+      "sha256": "0517247f05f35c76ae82206080c738516d9bf25b47e7ce7bc82eb7db0dca0920"
+    },
+    {
+      "path": "_next/static/chunks/app/_global-error/page-262cc1a3daddeb7a.js",
+      "bytes": 155,
+      "sha256": "94da64942ce6851d7e92d8250dde49811f2c66f1e89ef77415209b3510f9f9ac"
+    },
+    {
+      "path": "_next/static/chunks/app/_not-found/page-262cc1a3daddeb7a.js",
+      "bytes": 155,
+      "sha256": "94da64942ce6851d7e92d8250dde49811f2c66f1e89ef77415209b3510f9f9ac"
+    },
+    {
+      "path": "_next/static/chunks/app/clicks/page-c47fdb5e4ac69823.js",
+      "bytes": 7462,
+      "sha256": "7f786cbda5d57c3ce78ad219db7ed7e1312b77df0ed1a736909751b3ad8cfb7b"
+    },
+    {
+      "path": "_next/static/chunks/app/hire/page-262cc1a3daddeb7a.js",
+      "bytes": 155,
+      "sha256": "94da64942ce6851d7e92d8250dde49811f2c66f1e89ef77415209b3510f9f9ac"
+    },
+    {
+      "path": "_next/static/chunks/app/layout-8d12e6c721465b87.js",
+      "bytes": 7753,
+      "sha256": "834b12d818caadede08f8e49e589174cd19ba1b5a3ef73640c1a4a6b34e19c19"
+    },
+    {
+      "path": "_next/static/chunks/app/not-found-c9a48c9fa59a8edb.js",
+      "bytes": 187,
+      "sha256": "47a5f14e8111ff7c7b626db750236a12ffca0885f0fc1fb4a6db66939c8b942c"
+    },
+    {
+      "path": "_next/static/chunks/app/page-17dde54ae06d61f4.js",
+      "bytes": 230,
+      "sha256": "7d252efe248cc564944d8f5c7e14b15545976275587970c1687bf8d7e094d95d"
+    },
+    {
+      "path": "_next/static/chunks/app/projects/[slug]/page-0b2d708e231c68c7.js",
+      "bytes": 230,
+      "sha256": "721bb7d46567fef0fb43bb14b6108b6dd300cde278f2a721352c955c80bcee0b"
+    },
+    {
+      "path": "_next/static/chunks/app/projects/page-c9a48c9fa59a8edb.js",
+      "bytes": 187,
+      "sha256": "47a5f14e8111ff7c7b626db750236a12ffca0885f0fc1fb4a6db66939c8b942c"
+    },
+    {
+      "path": "_next/static/chunks/app/resume/page-190a09f509a648d7.js",
+      "bytes": 182,
+      "sha256": "b79091b5e696cc4b6bdfbe3bc3974a018809f332081ae5cff8daba49a9151410"
+    },
+    {
+      "path": "_next/static/chunks/app/sitemap.xml/route-262cc1a3daddeb7a.js",
+      "bytes": 155,
+      "sha256": "94da64942ce6851d7e92d8250dde49811f2c66f1e89ef77415209b3510f9f9ac"
+    },
+    {
+      "path": "_next/static/chunks/framework-6cf1e6a62a0e875a.js",
+      "bytes": 218916,
+      "sha256": "c18de6c19b42b42f8bdebf71a0657888820d0310f8bbe628acf9a9cd3eda5eda"
+    },
+    {
+      "path": "_next/static/chunks/main-app-0d4fbe98a0effe04.js",
+      "bytes": 513,
+      "sha256": "ea3e9805d7909a3ae2382852c1cb3b8e9d28157915d482aa22b96e75e167654d"
+    },
+    {
+      "path": "_next/static/chunks/main-be25fb0bf10fa3ea.js",
+      "bytes": 137434,
+      "sha256": "a4ff33df3d59f1c8752e363140ffd9e84ffedca141d555b9c9dfc9728a305272"
+    },
+    {
+      "path": "_next/static/chunks/next/dist/client/components/builtin/app-error-262cc1a3daddeb7a.js",
+      "bytes": 155,
+      "sha256": "94da64942ce6851d7e92d8250dde49811f2c66f1e89ef77415209b3510f9f9ac"
+    },
+    {
+      "path": "_next/static/chunks/next/dist/client/components/builtin/forbidden-262cc1a3daddeb7a.js",
+      "bytes": 155,
+      "sha256": "94da64942ce6851d7e92d8250dde49811f2c66f1e89ef77415209b3510f9f9ac"
+    },
+    {
+      "path": "_next/static/chunks/next/dist/client/components/builtin/global-error-261017254bb5f5e8.js",
+      "bytes": 179,
+      "sha256": "d6ed1678cdf462b7fb277b759834e9541c460507fae8ba8e6ba891d674f52bc4"
+    },
+    {
+      "path": "_next/static/chunks/next/dist/client/components/builtin/unauthorized-262cc1a3daddeb7a.js",
+      "bytes": 155,
+      "sha256": "94da64942ce6851d7e92d8250dde49811f2c66f1e89ef77415209b3510f9f9ac"
+    },
+    {
+      "path": "_next/static/chunks/polyfills-42372ed130431b0a.js",
+      "bytes": 112594,
+      "sha256": "0973c1d64c88adc8e3c950410cb58b288f72118d5965b78049438deb8f2f9683"
+    },
+    {
+      "path": "_next/static/chunks/webpack-428e727893266c2e.js",
+      "bytes": 3326,
+      "sha256": "4fd7143537debca11daf143a93db23f43deb3ce9e5c40d0bb7623fecba70527b"
+    },
+    {
+      "path": "_next/static/css/a6ada99f536f082d.css",
+      "bytes": 31618,
+      "sha256": "b37ee97009204748f712440b117fa101e3a71bc46ccfa194eae4ed8012ba27ee"
+    },
+    {
+      "path": "_not-found/__next._full.txt",
+      "bytes": 4044,
+      "sha256": "abafdd125b76b7371b11b624afc0f5243dd06e6dc660cab4e73dfa5c66d7ccbe"
+    },
+    {
+      "path": "_not-found/__next._not-found.__PAGE__.txt",
+      "bytes": 3506,
+      "sha256": "32d40e672e985184066fc62f70f5d0fafae3b0abf3df0e2549698f04f62c5544"
+    },
+    {
+      "path": "_not-found/__next._tree.txt",
+      "bytes": 217,
+      "sha256": "13585f4d297ddf4e5fa652bead62bf31999f32933358fa0e8b2943c2ff59c480"
+    },
+    {
+      "path": "_not-found/index.html",
+      "bytes": 10061,
+      "sha256": "087f3ba9df24657300729f8bc4f9f51e7607bc1383058d08c95fa84d61fca6b9"
+    },
+    {
+      "path": "_not-found/index.txt",
+      "bytes": 4044,
+      "sha256": "abafdd125b76b7371b11b624afc0f5243dd06e6dc660cab4e73dfa5c66d7ccbe"
+    },
+    {
+      "path": "assets/future-ambition-6QsIs2zK.m4a",
+      "bytes": 252121,
+      "sha256": "9a321b7b761cf53e736affc365cd1685d4d166f8e4c2fe79fd15dfe154263da9"
+    },
+    {
+      "path": "assets/future-ambition-B2b881-9.ogg",
+      "bytes": 254863,
+      "sha256": "dd9967852b088bc54edead952b407272f8f3025770da104ee4e1bbb27b28882a"
+    },
+    {
+      "path": "assets/sayed/aitd.png",
+      "bytes": 1412575,
+      "sha256": "89c42b2b488731e77743b385a147951df3fe4764026dec8f6af58d4c2a752258"
+    },
+    {
+      "path": "assets/sayed/avatar-neutral.svg",
+      "bytes": 391,
+      "sha256": "a9b4fce2e245fae202ff623efce855c88ff5fb24871c2c85719da2a62d06d0a8"
+    },
+    {
+      "path": "assets/sayed/career-path-visualizer.png",
+      "bytes": 1036218,
+      "sha256": "acc20bddc6fd00bda6f903fe48dba548a24f0f0bd863463ec82e19dcaa24b37a"
+    },
+    {
+      "path": "assets/sayed/deblurai.png",
+      "bytes": 801156,
+      "sha256": "4f3a43acc6aebbf9b5c977e1b16d02bfd5855aadb8ebe6352a051331cb2069ca"
+    },
+    {
+      "path": "assets/sayed/lost-and-found.png",
+      "bytes": 1218685,
+      "sha256": "caccdb33a2c2a2eda53e521fb736a0903e682a5ae0151adf1fda0a81eb8e9246"
+    },
+    {
+      "path": "assets/sayed/notifyiq.png",
+      "bytes": 1326035,
+      "sha256": "bb439dba1910ea04d238e5014df5925c54cb431f351ab998602ec66ee606006e"
+    },
+    {
+      "path": "assets/sayed/solar-crm-hub.png",
+      "bytes": 1500400,
+      "sha256": "2266a75c214e8dfd0bf724e7fab7e952119f43bb13ef20ca5184b70f51967919"
+    },
+    {
+      "path": "clicks/__next._full.txt",
+      "bytes": 4573,
+      "sha256": "c78d2d3c8d52b8081ad814e4a4be83ab3e2af527e3948cf639a21172ac743770"
+    },
+    {
+      "path": "clicks/__next._tree.txt",
+      "bytes": 213,
+      "sha256": "2ad928eb747bb65945cc9eb973c44d7e1947a7425948d0d9d9879ba8c1104852"
+    },
+    {
+      "path": "clicks/__next.clicks.__PAGE__.txt",
+      "bytes": 4038,
+      "sha256": "f3a5bc2047b3ddf9236c4998125bddf1394b33a1b86596bc5c614298c8413897"
+    },
+    {
+      "path": "clicks/index.html",
+      "bytes": 11900,
+      "sha256": "06bfd50b44385be214b4849504d787a2f131333a7db48fb372af514863d9a4e3"
+    },
+    {
+      "path": "clicks/index.txt",
+      "bytes": 4573,
+      "sha256": "c78d2d3c8d52b8081ad814e4a4be83ab3e2af527e3948cf639a21172ac743770"
+    },
+    {
+      "path": "fonts/C64-Pro-Mono.woff2",
+      "bytes": 1820,
+      "sha256": "7b5b54f40173c98a08d0d7f5e6e49e2ab44c674d25c0876fb36bc7402319dc8b"
+    },
+    {
+      "path": "hire/__next._full.txt",
+      "bytes": 5398,
+      "sha256": "8fc07d8044de5f37ce6aa9ad2cd77f5c17950be8240b299212e9599d546564bc"
+    },
+    {
+      "path": "hire/__next._tree.txt",
+      "bytes": 211,
+      "sha256": "9736536a488d8c4b99b587eaff0d3b3b372e1626c8de6615ccc665adfce508ca"
+    },
+    {
+      "path": "hire/__next.hire.__PAGE__.txt",
+      "bytes": 4866,
+      "sha256": "d262a5266529343c7b0e9fe22e0e0a315553f811195fbf241bbecb2401ce4b4a"
+    },
+    {
+      "path": "hire/index.html",
+      "bytes": 12747,
+      "sha256": "f7845f4ebfa4909957f958f7f4159bb0f9ca371b023ec303deab6feb268329c5"
+    },
+    {
+      "path": "hire/index.txt",
+      "bytes": 5398,
+      "sha256": "8fc07d8044de5f37ce6aa9ad2cd77f5c17950be8240b299212e9599d546564bc"
+    },
+    {
+      "path": "icon.svg",
+      "bytes": 396,
+      "sha256": "72a5584c53fc67a6fa58ec490db4a8bd50c5347056c81b92f2b14b23d34700d9"
+    },
+    {
+      "path": "index.html",
+      "bytes": 25060,
+      "sha256": "a1f84e074cc1e96fea9e2e04305bfa8eaa119df7e15fba2718faaaa94aff3d5e"
+    },
+    {
+      "path": "index.txt",
+      "bytes": 11799,
+      "sha256": "1426a5902200d27e958d9dde6f3567c1e2e58168bdbf183d5d1ca092e2181d31"
+    },
+    {
+      "path": "projects/__next._full.txt",
+      "bytes": 109108,
+      "sha256": "4746673a9af1249443fa4083ad29ca858a10c72f63161c6b62e11f4cbce251a6"
+    },
+    {
+      "path": "projects/__next._tree.txt",
+      "bytes": 215,
+      "sha256": "5ea8cca3caf264bdcb3d2ccca51b4fe3e855b8cc3a61be9abbe4710a76c9f262"
+    },
+    {
+      "path": "projects/__next.projects.__PAGE__.txt",
+      "bytes": 108507,
+      "sha256": "8a38a67f9287355b6ca6d71d0fd15d5638a593a0cebec680942eb2d18bc2cc46"
+    },
+    {
+      "path": "projects/aitd/__next._full.txt",
+      "bytes": 26325,
+      "sha256": "cf5729285c5c8b51207fa414c50700460f18e67b2fe21d4298631208145eb4d4"
+    },
+    {
+      "path": "projects/aitd/__next._tree.txt",
+      "bytes": 294,
+      "sha256": "b66546bf7c7db9f84e526917e18f20fdbefef1857a81d298d13c5891f26e76ec"
+    },
+    {
+      "path": "projects/aitd/__next.projects.$d$slug.__PAGE__.txt",
+      "bytes": 25902,
+      "sha256": "8f5801499a447cb6d2e808c555aee1af532b7946fe0d7cd93abfaa25fedc9d78"
+    },
+    {
+      "path": "projects/aitd/index.html",
+      "bytes": 49498,
+      "sha256": "79f5728c9e2a719d30250b0742bdfadb3940027ac15fe221416b1fa9dc5e4c6d"
+    },
+    {
+      "path": "projects/aitd/index.txt",
+      "bytes": 26325,
+      "sha256": "cf5729285c5c8b51207fa414c50700460f18e67b2fe21d4298631208145eb4d4"
+    },
+    {
+      "path": "projects/career-path-visualizer/__next._full.txt",
+      "bytes": 27191,
+      "sha256": "d6b7c1bc0f5a137098893fb45a86295aa22d7c7ac4375ee6d6578a7d6a765737"
+    },
+    {
+      "path": "projects/career-path-visualizer/__next._tree.txt",
+      "bytes": 312,
+      "sha256": "caceef27a5e5b30a9525f1fea21b709f159d860cc23fd7e638bf5fbf915b4653"
+    },
+    {
+      "path": "projects/career-path-visualizer/__next.projects.$d$slug.__PAGE__.txt",
+      "bytes": 26760,
+      "sha256": "1483f04af31ba9882375b21b2de11d5608258cf2e261280f6145c4a400cd16b7"
+    },
+    {
+      "path": "projects/career-path-visualizer/index.html",
+      "bytes": 50871,
+      "sha256": "20b313b84c795dce2b7fb53e008900f6ff37344f0cea04517764ca75e9644499"
+    },
+    {
+      "path": "projects/career-path-visualizer/index.txt",
+      "bytes": 27191,
+      "sha256": "d6b7c1bc0f5a137098893fb45a86295aa22d7c7ac4375ee6d6578a7d6a765737"
+    },
+    {
+      "path": "projects/deblurai/__next._full.txt",
+      "bytes": 26449,
+      "sha256": "cf03591cb9553db88e89897c5683e188e3b958211221098a914acc3b910ad6bc"
+    },
+    {
+      "path": "projects/deblurai/__next._tree.txt",
+      "bytes": 298,
+      "sha256": "16d65f6faca88303566dd44503c35ff4d7ed48669740580ef7b2ce8819d7a4b8"
+    },
+    {
+      "path": "projects/deblurai/__next.projects.$d$slug.__PAGE__.txt",
+      "bytes": 26022,
+      "sha256": "4eac937c9a22545a0868f33c961829427f878d4f4a8f0f8d84c3fb3b32780a10"
+    },
+    {
+      "path": "projects/deblurai/index.html",
+      "bytes": 49710,
+      "sha256": "1ef25373b80bddb60253811db258fe4df8cb695fa5b1161aa54071bacd5dd494"
+    },
+    {
+      "path": "projects/deblurai/index.txt",
+      "bytes": 26449,
+      "sha256": "cf03591cb9553db88e89897c5683e188e3b958211221098a914acc3b910ad6bc"
+    },
+    {
+      "path": "projects/index.html",
+      "bytes": 208572,
+      "sha256": "551d39b70bb3d3a4bcc1ce5ad07322299a426cca09d00eedf73820d3d1d34ca4"
+    },
+    {
+      "path": "projects/index.txt",
+      "bytes": 109108,
+      "sha256": "4746673a9af1249443fa4083ad29ca858a10c72f63161c6b62e11f4cbce251a6"
+    },
+    {
+      "path": "projects/lost-and-found/__next._full.txt",
+      "bytes": 26017,
+      "sha256": "36ba7392463b7118ae011c6130dddf7b21e9dff3af0cfc856819f0746d5589d6"
+    },
+    {
+      "path": "projects/lost-and-found/__next._tree.txt",
+      "bytes": 304,
+      "sha256": "0f8fba681134fc1a459b11cd39d253274b9dec09fd4da729d22e2238c4c40b1d"
+    },
+    {
+      "path": "projects/lost-and-found/__next.projects.$d$slug.__PAGE__.txt",
+      "bytes": 25584,
+      "sha256": "a12e25b3751860f8128f47d78a71720b5ebe2c4238a6d3d12cddbdbb899a7932"
+    },
+    {
+      "path": "projects/lost-and-found/index.html",
+      "bytes": 49078,
+      "sha256": "74ba36e29ff9d559cf9e95bda3a50059399c149c5d5d13056cf7e60128781e8c"
+    },
+    {
+      "path": "projects/lost-and-found/index.txt",
+      "bytes": 26017,
+      "sha256": "36ba7392463b7118ae011c6130dddf7b21e9dff3af0cfc856819f0746d5589d6"
+    },
+    {
+      "path": "projects/notifyiq/__next._full.txt",
+      "bytes": 26065,
+      "sha256": "9d279d5932e890892310bc429dbcbee21077b059cba09a4a4120add706d27c53"
+    },
+    {
+      "path": "projects/notifyiq/__next._tree.txt",
+      "bytes": 298,
+      "sha256": "920d2e8c7748b728c5d00345d86243faf3f7205d20a1dadb8c00d1b78b09a8bb"
+    },
+    {
+      "path": "projects/notifyiq/__next.projects.$d$slug.__PAGE__.txt",
+      "bytes": 25658,
+      "sha256": "e3537ad26a24b8354bed4578710b00cf27118228431b8501d1f325fab87e9d64"
+    },
+    {
+      "path": "projects/notifyiq/index.html",
+      "bytes": 49098,
+      "sha256": "ada19cd80070be8639c2a5bd6e77bcd4d28647fe0f6e4ffe6784c226d78743a8"
+    },
+    {
+      "path": "projects/notifyiq/index.txt",
+      "bytes": 26065,
+      "sha256": "9d279d5932e890892310bc429dbcbee21077b059cba09a4a4120add706d27c53"
+    },
+    {
+      "path": "projects/solar-crm-hub/__next._full.txt",
+      "bytes": 26761,
+      "sha256": "762b1bb43396598505024e9937c68501f31cd1f94ec30ee1ea2fb2b82b7b716b"
+    },
+    {
+      "path": "projects/solar-crm-hub/__next._tree.txt",
+      "bytes": 303,
+      "sha256": "9496c3245ad459c0045ca3dce24d5452c18d1487aef40ea3e8bd17042e66f96f"
+    },
+    {
+      "path": "projects/solar-crm-hub/__next.projects.$d$slug.__PAGE__.txt",
+      "bytes": 26329,
+      "sha256": "ab0cad2cf30786da507c86ee9067f9e2e9d0a7501e89489aee292bf2a5c66885"
+    },
+    {
+      "path": "projects/solar-crm-hub/index.html",
+      "bytes": 50193,
+      "sha256": "31528f4f014370d2e123dfc976c9bfedc8ffbef12e8dec36a0af05464b156523"
+    },
+    {
+      "path": "projects/solar-crm-hub/index.txt",
+      "bytes": 26761,
+      "sha256": "762b1bb43396598505024e9937c68501f31cd1f94ec30ee1ea2fb2b82b7b716b"
+    },
+    {
+      "path": "resume/__next._full.txt",
+      "bytes": 4759,
+      "sha256": "4ddd18174295d1e1ad1b740d91e0d2afa55cfc08b98f47154db8302818152794"
+    },
+    {
+      "path": "resume/__next._tree.txt",
+      "bytes": 213,
+      "sha256": "7cff4b72375cec82957e22b4a4e1c933443da0ce2846f05cdc2e330d25422adb"
+    },
+    {
+      "path": "resume/__next.resume.__PAGE__.txt",
+      "bytes": 4224,
+      "sha256": "b49207f5975d68d69fcaffb702a884d69ca0bc39afb356c73a727d36025ed11a"
+    },
+    {
+      "path": "resume/index.html",
+      "bytes": 18423,
+      "sha256": "d298cdf54f287a7a281d39b8feb0a59bf89c2d615edddb13dec97951173b4896"
+    },
+    {
+      "path": "resume/index.txt",
+      "bytes": 4759,
+      "sha256": "4ddd18174295d1e1ad1b740d91e0d2afa55cfc08b98f47154db8302818152794"
+    },
+    {
+      "path": "sitemap.xml",
+      "bytes": 850,
+      "sha256": "449547c0d89ca66536c574e66ddc5c294072032dbc23570b3ea48e98ab6a3677"
+    }
+  ],
+  "sourceHashes": {
+    "app/sitemap.ts": "45b6077ef6d4a784c907306e03d104beb533d97d817eddc9c5828110b9c101f4",
+    "app/layout.tsx": "eedc9bc408e085cd4612d085f96877a735b473b99540ed377c334308bc99cbe9",
+    "app/page.tsx": "91997122d2356c20c2c751ab7a94778f22340a9764ddec7da6586cc498294a9b",
+    "app/globals.css": "10ec0682711c385093f11741c959d2c238ee73d51ca4186c81970609ed2be299",
+    "app/not-found.tsx": "dea2d06674596b92987cd678d2fd3e0b6b6ff4f5b28a899c3d0a164c7895bec6",
+    "app/projects/page.tsx": "f598d4d8830c99e7e6e6cc88c9f87ad4a58ff2856f2c34bf7c1700c5e203697d",
+    "app/resume/page.tsx": "a6118cc089f6a3081d49edf51c487155491ac3d5a072cd35dc7a309edcf57c89",
+    "app/hire/page.tsx": "349061865cf41eba1c5a015cedf25b37e2e5d4f567608a5bd98affc8ecb6526e",
+    "app/clicks/page.tsx": "9ff488f48c797d6133841fe782af6e16096b123c19cdab4acc1041c30e792f2b",
+    "app/projects/[slug]/page.tsx": "6b4fdaa1b471c519fb0f7db71965fe88a0010580d413d303be07bee0966e5459",
+    "components/useLoadingSound.ts": "4a803997d3a12d5f08bbf836deb32b9c466ce65bd4ba0549bd1be49901b1e7cc",
+    "components/Content.tsx": "fadb29bd19b0e6c63e4bf651ab8cae0e17fbc00431f2b9c915b39ef1a718d22f",
+    "components/RetroDialog.tsx": "c70accd08f757c55e93ccfe57897fa2959092add2e7f253fa55f91021bb53487",
+    "components/PhotographyGallery.tsx": "e35d0047de9fb2525b22c7a1e613792172f8daf3444c68d33d666a02819bee71",
+    "components/Sprite.tsx": "c006e325c674de97e26ae906f59d199c284fd2ea102af342926af777f63687d4",
+    "components/Computer.tsx": "deac8943b18389a964d225da39e668cc76c01db38bbad25baf0e5d429e223f7a",
+    "components/Boot.tsx": "edb2cda38f81b4872afa6262bc97b22da9f66f9a7756a9e917c94416b3b624a9",
+    "lib/content.json": "3ecba2a54fa3b5dd3d73ed3291490eb6f2c575a60303bd556ca68467a36f56b4",
+    "lib/gallery.ts": "cbc66e55a5ef6c12b73b84116205b40f8970ff3b3198ab82e7a282c6483e0846",
+    "lib/cloudinary.ts": "ac51fc316f64a4adc354639bf746136b2139b436199881cd76944bcbd8f6d420",
+    "lib/programs.ts": "0ae28db35d870a642bcbbd952f6888dfc18bdc81dec5fe4476a5d4ab2fe64a5d",
+    "lib/content.ts": "2c48c0982c1a631282452f9f7f8721b0209ea508b74b6f2eaf0be38232210810",
+    "lib/cloudinary-policy.mjs": "0491280a6b8a6024d472a3ac14a1a4c0752d808912f727aca0a6b62d831a7b2b",
+    "lib/profile.ts": "42207ea4a81b44fdc4b8c02e52dffadd9cc8bcd5cab61f5deab789d3d18bbc03",
+    "public/icon.svg": "72a5584c53fc67a6fa58ec490db4a8bd50c5347056c81b92f2b14b23d34700d9",
+    "public/fonts/C64-Pro-Mono.woff2": "7b5b54f40173c98a08d0d7f5e6e49e2ab44c674d25c0876fb36bc7402319dc8b",
+    "public/assets/future-ambition-B2b881-9.ogg": "dd9967852b088bc54edead952b407272f8f3025770da104ee4e1bbb27b28882a",
+    "public/assets/future-ambition-6QsIs2zK.m4a": "9a321b7b761cf53e736affc365cd1685d4d166f8e4c2fe79fd15dfe154263da9",
+    "public/assets/sayed/notifyiq.png": "bb439dba1910ea04d238e5014df5925c54cb431f351ab998602ec66ee606006e",
+    "public/assets/sayed/solar-crm-hub.png": "2266a75c214e8dfd0bf724e7fab7e952119f43bb13ef20ca5184b70f51967919",
+    "public/assets/sayed/career-path-visualizer.png": "acc20bddc6fd00bda6f903fe48dba548a24f0f0bd863463ec82e19dcaa24b37a",
+    "public/assets/sayed/lost-and-found.png": "caccdb33a2c2a2eda53e521fb736a0903e682a5ae0151adf1fda0a81eb8e9246",
+    "public/assets/sayed/avatar-neutral.svg": "a9b4fce2e245fae202ff623efce855c88ff5fb24871c2c85719da2a62d06d0a8",
+    "public/assets/sayed/deblurai.png": "4f3a43acc6aebbf9b5c977e1b16d02bfd5855aadb8ebe6352a051331cb2069ca",
+    "public/assets/sayed/aitd.png": "89c42b2b488731e77743b385a147951df3fe4764026dec8f6af58d4c2a752258",
+    "next.config.ts": "68532ee0dba85377780e56afd3d97ae6f8ba0a1dd6fc95e4234bd5b6b66ccb91",
+    "package.json": "be810e158a2164296feb6d39cdfe16b22fd298b2d9562ce7c2b4565189d8a41d",
+    "package-lock.json": "e3964be51f50b5fecd2b5610f43aaec6c9c25eb46ae1ec899f0b981ea1c3f207",
+    "postcss.config.mjs": "a1a188221f064d964dd9958c3d48b0c23252fabbeb6099d95ee8e15c764718b0",
+    "tsconfig.json": "64f7e8b7fea55531ec63d48afe993c863b9e3b2e58711b998ec22d2856622c2c"
+  }
+}

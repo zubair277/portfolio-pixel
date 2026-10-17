@@ -1,7 +1,8 @@
 import Link from "next/link";
 import { notFound } from "next/navigation";
-import data from "../../../lib/content.json";
+import data from "../../../lib/content";
 import { Sprite } from "../../../components/Sprite";
+import { pageMetadata } from "../../../lib/profile";
 import { Screenshot } from "../../../components/Content";
 export function generateStaticParams() {
   return data.projects.map(({ slug }) => ({ slug }));
@@ -12,10 +13,12 @@ export async function generateMetadata({
   params: Promise<{ slug: string }>;
 }) {
   const { slug } = await params;
-  return {
-    title:
-      data.projects.find((p) => p.slug === slug)?.name ?? "Project not found",
-  };
+  const project = data.projects.find((p) => p.slug === slug);
+  return pageMetadata(
+    project?.name ?? "Project not found",
+    `/projects/${slug}/`,
+    project?.summary,
+  );
 }
 export default async function ProjectPage({
   params,

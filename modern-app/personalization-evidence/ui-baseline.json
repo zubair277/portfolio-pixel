@@ -1,0 +1,71 @@
+{
+  "checkpoint": "9a74e2db7efce3ac18483042f4da4e5406eac4c4",
+  "hashes": {
+    "app/globals.css": "10ec0682711c385093f11741c959d2c238ee73d51ca4186c81970609ed2be299",
+    "components/Computer.tsx": "a3ee2496557bd16f9ca2f90c384f87215723646e4a1e251389de297a69ba97ef",
+    "components/Boot.tsx": "630a42bd2763eb25dc9cb726fa72fc710c9fc3a6b29b6a8d9ff83f812301b1f8",
+    "components/Content.tsx": "82da02d451270d465f2ba357f82d88cd753b03ecda4fdb1c2ef99bf1128c7e1a",
+    "components/PhotographyGallery.tsx": "e35d0047de9fb2525b22c7a1e613792172f8daf3444c68d33d666a02819bee71",
+    "components/RetroDialog.tsx": "c70accd08f757c55e93ccfe57897fa2959092add2e7f253fa55f91021bb53487",
+    "lib/gallery.ts": "cbc66e55a5ef6c12b73b84116205b40f8970ff3b3198ab82e7a282c6483e0846",
+    "lib/cloudinary.ts": "ac51fc316f64a4adc354639bf746136b2139b436199881cd76944bcbd8f6d420",
+    "next.config.ts": "68532ee0dba85377780e56afd3d97ae6f8ba0a1dd6fc95e4234bd5b6b66ccb91"
+  },
+  "structure": [
+    {
+      "tag": "DIV",
+      "class": "outer",
+      "id": ""
+    },
+    {
+      "tag": "DIV",
+      "class": "screen",
+      "id": ""
+    },
+    {
+      "tag": "NAV",
+      "class": "tabs flex flex-wrap",
+      "id": ""
+    },
+    {
+      "tag": "MAIN",
+      "class": "scroller",
+      "id": "main-content"
+    },
+    {
+      "tag": "DIV",
+      "class": "intro flex flex-wrap items-start gap-6 mt-6",
+      "id": ""
+    },
+    {
+      "tag": "SECTION",
+      "class": "skills mt-6",
+      "id": ""
+    },
+    {
+      "tag": "SECTION",
+      "class": "recommendations mt-6",
+      "id": ""
+    },
+    {
+      "tag": "NAV",
+      "class": "links flex flex-wrap",
+      "id": ""
+    }
+  ],
+  "breakpoints": [
+    "@media (max-width: 575.98px) ",
+    "@media (prefers-reduced-motion: reduce) ",
+    "@media (max-width: 575.98px) ",
+    "@media (prefers-reduced-motion: reduce) ",
+    "@media (max-width: 575.98px) ",
+    "@media (max-width: 640px) ",
+    "@media (min-width: 560px) ",
+    "@media (max-width: 575.98px) ",
+    "@media (min-width: 576px) ",
+    "@media (max-width: 575.98px) ",
+    "@media (max-width: 640px) ",
+    "@media (max-width: 1100px) ",
+    "@media (max-width: 359px) "
+  ]
+}

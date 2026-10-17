@@ -7,22 +7,25 @@ export const tabs = [
 ] as const;
 
 export const socials = [
-  ["Github", "https://github.com/JamesMahy"],
-  ["LinkedIn", "https://www.linkedin.com/in/james-mahy/"],
-  ["Twitch", "https://twitch.tv/mahybe"],
-  ["Substack", "https://mahybe.substack.com/"],
-  ["Bluesky", "https://bsky.app/profile/mahybe.com"],
+  ["Github", "https://github.com/zubair277"],
+  ["LinkedIn", "https://www.linkedin.com/in/sayed-zubair/"],
+  ["X", "https://x.com/zubaiir07"],
+  ["Website", "https://www.sayedzubair.com/"],
+  ["Email", "mailto:sayedzubair0304004@gmail.com"],
 ] as const;
 
 const programs: Record<string, { file: string; bytes: number }> = {
-  "/": { file: "JAMES", bytes: 0 },
+  "/": { file: "ZUBAIR", bytes: 0 },
   "/resume": { file: "RESUME", bytes: 17408 },
   "/projects": { file: "PROJECTS", bytes: 7168 },
   "/clicks": { file: "BEST_CLICKS.EXE", bytes: 8192 },
   "/hire": { file: "HIRE.ME", bytes: 3072 },
-  "/projects/bearly-fit": { file: "BEARLY.FIT", bytes: 11264 },
-  "/projects/sosa": { file: "SOSA", bytes: 13312 },
-  "/projects/daily-diamond": { file: "DAILY.DIAMOND", bytes: 9216 },
+  "/projects/notifyiq": { file: "NOTIFYIQ", bytes: 11264 },
+  "/projects/lost-and-found": { file: "LOST.AND.FOUND", bytes: 13312 },
+  "/projects/career-path-visualizer": { file: "CAREER.PATH", bytes: 9216 },
+  "/projects/solar-crm-hub": { file: "SOLAR.CRM", bytes: 11264 },
+  "/projects/aitd": { file: "AITD", bytes: 9216 },
+  "/projects/deblurai": { file: "DEBLURAI", bytes: 13312 },
 };
 
 export function normalizePath(path: string) {

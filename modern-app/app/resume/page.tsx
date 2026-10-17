@@ -1,5 +1,6 @@
 import { Resume } from "../../components/Content";
-export const metadata = { title: "Resume - 20 years of roles" };
+import { pageMetadata } from "../../lib/profile";
+export const metadata = pageMetadata("Resume", "/resume/");
 export default function ResumePage() {
   return <Resume />;
 }

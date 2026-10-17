@@ -7,13 +7,14 @@
     "build": "NEXT_TELEMETRY_DISABLED=1 next build --webpack",
     "start": "node scripts/serve.mjs",
     "typecheck": "tsc --noEmit",
-    "test": "node --import tsx scripts/test-interactions.tsx",
+    "test": "node --import tsx scripts/test-interactions.tsx && npm run test:hydration",
     "verify": "node scripts/verify-local.mjs",
     "format": "prettier --write app components scripts lib",
     "test:local": "node scripts/test-local.mjs",
     "test:offline": "node scripts/test-offline.mjs",
     "test:browser": "node scripts/test-browser.mjs",
-    "test:gallery": "node --import tsx scripts/test-gallery-browser.mjs"
+    "test:gallery": "node --import tsx scripts/test-gallery-browser.mjs",
+    "test:hydration": "node --import tsx scripts/test-computer-hydration.mjs"
   },
   "dependencies": {
     "lucide-react": "^0.468.0",

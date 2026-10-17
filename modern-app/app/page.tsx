@@ -1,20 +1,17 @@
 import Link from "next/link";
-import data from "../lib/content.json";
+import data from "../lib/content";
 import { Recommendation } from "../components/Content";
-const skills: [string, string, number, string][] = [
-  ["JAVASCRIPT", "20Y", 100, "2005 > 2026"],
-  ["PHP", "20Y", 100, "2005 > 2025"],
-  ["NODE", "10Y", 50, "2012 > 2025"],
-  ["AWS", "10Y", 50, "2014 > 2026"],
-  ["TYPESCRIPT", "7Y", 35, "2019 > 2026"],
-  ["REACT", "6Y", 30, "2020 > 2026"],
-  ["REACT NATIVE", "6Y", 30, "2020 > 2026"],
-  ["JAVA", "5Y", 25, "2005 > 2025"],
-  ["OBJECTIVE-C + SWIFT", "3Y", 15, "2012 > 2025"],
-  ["AI / LLM", "1.5Y", 8, "2024 > 2026"],
-  ["KOTLIN", "1Y", 5, "2024 > 2026"],
-  ["AZURE", "1Y", 5, "2021"],
-];
+import { pageMetadata, profile } from "../lib/profile";
+export const metadata = {
+  ...pageMetadata("Home", "/"),
+  title: { absolute: `${profile.name} - ${profile.title}` },
+};
+const skills: [string, string, number, string][] = data.skills.map((name) => [
+  name.toUpperCase(),
+  "YES",
+  100,
+  "listed on my portfolio",
+]);
 export default function Home() {
   return (
     <div className="home-page">
@@ -22,50 +19,48 @@ export default function Home() {
         <Link
           className="availability"
           href="/hire"
-          aria-label="Available 08/2026 - hire me"
+          aria-label="Connect with Sayed Zubair"
         >
           <span className="chip green inline-flex items-center gap-2">
             <span aria-hidden="true" className="blinker" />
-            Available 08/2026
+            Let’s connect
           </span>
         </Link>
       </div>
       <div className="intro flex flex-wrap items-start gap-6 mt-6">
         <img
-          src="/assets/james-pixel-CMny9f1A.png"
-          alt="Pixel-art portrait of James Mahy"
+          src="/assets/sayed/avatar-pixel.png"
+          alt="Pixel art of Sayed Zubair solving a Rubik’s cube by the beach"
           width={160}
           height={160}
+          style={{ aspectRatio: "1 / 1", objectFit: "cover" }}
         />
         <div>
           <h1>
-            Hi, I&apos;m James, a{" "}
+            Hi, I&apos;m Sayed Zubair, a{" "}
             <span>
-              Full Stack Engineer with 20 Years experience from Bristol in the
-              UK
+              Full Stack Developer &amp; AI Enthusiast from Goa, India
             </span>
           </h1>
           <p>
-            I grew up in the 80s/90s and became obsessed with building stuff
-            from the moment I got my first C64.
+            I love turning ideas into real products and solving problems that
+            matter.
           </p>
         </div>
       </div>
       <p>
-        You might know me from building <Link href="/projects/sosa">SoSa</Link>{" "}
-        or <Link href="/projects/bearly-fit">Bearly Fit</Link> on{" "}
-        <a href="https://twitch.tv/mahybe">Twitch</a> or sharing my journey
-        through <a href="https://mahybe.substack.com/">Substack</a> or{" "}
-        <a href="https://www.linkedin.com/in/james-mahy/">LinkedIn</a>.
+        I build scalable web apps, explore AI and learn new technology every
+        day. My projects include <Link href="/projects/notifyiq">NotifyIQ</Link>{" "}
+        and <Link href="/projects/solar-crm-hub">Solar CRM Hub</Link>.
       </p>
       <p>
-        If you&apos;re looking for a passionate, experienced, product led and
-        user focused engineer then let&apos;s have a chat :)
+        Have a project in mind or just want to say hi? Let&apos;s connect on{" "}
+        <a href="https://www.linkedin.com/in/sayed-zubair/">LinkedIn</a>.
       </p>
       <section className="skills mt-6" aria-labelledby="skills-heading">
         <div className="py-2">
           <h2 className="label secondary m-0 px-4 py-1" id="skills-heading">
-            20 years, by language
+            Technologies I use
           </h2>
         </div>
         <ul className="rows mt-2 mb-0 p-4">
@@ -76,12 +71,12 @@ export default function Home() {
                 <span className="fill" style={{ width: `${width}%` }} />
               </span>
               <span className="years">{years}</span>
-              <span className="visually-hidden">Used {range}</span>
+              <span className="visually-hidden">{range}</span>
             </li>
           ))}
         </ul>
         <p className="skills-note mt-4 mb-0 p-4" aria-hidden="true">
-          Years worked, across the roles on the CV.
+          Listed technologies; bars show inclusion, not years or proficiency.
         </p>
       </section>
       <section
@@ -93,7 +88,7 @@ export default function Home() {
             id="recommendations-heading"
             className="label light m-0 px-4 py-1"
           >
-            Nice things people said
+            Recommendations
           </h2>
         </div>
         <ul className="list flex flex-col gap-6 mt-4 mb-0 p-4">

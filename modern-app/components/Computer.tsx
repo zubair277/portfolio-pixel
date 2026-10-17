@@ -6,6 +6,7 @@ import {
   useEffect,
   useRef,
   useState,
+  useSyncExternalStore,
   type CSSProperties,
 } from "react";
 import { AnimatePresence, motion, useReducedMotion } from "motion/react";
@@ -18,8 +19,21 @@ import {
   socials,
   tabs,
 } from "../lib/programs";
+// The router can expose a different pathname while hydrating cached/dev HTML.
+// React uses the same server snapshot for SSR and the first hydration render,
+// then reads the current client snapshot. Navigation stays synchronous afterwards.
+const subscribeToHydration = () => () => {};
+const clientHydrationSnapshot = () => true;
+const serverHydrationSnapshot = () => false;
+
 export function Computer({ children }: { children: React.ReactNode }) {
-  const path = normalizePath(usePathname());
+  const pathname = usePathname();
+  const hydrated = useSyncExternalStore(
+    subscribeToHydration,
+    clientHydrationSnapshot,
+    serverHydrationSnapshot,
+  );
+  const path = normalizePath(hydrated ? pathname : "/");
   const reduced = useReducedMotion();
   const main = useRef<HTMLElement>(null);
   const trough = useRef<HTMLDivElement>(null);
@@ -28,26 +42,28 @@ export function Computer({ children }: { children: React.ReactNode }) {
   const bootStarted = useRef(false);
   const endBoot = useCallback(() => setBoot(false), []);
   useEffect(() => {
-    if (reduced === null || bootStarted.current) return;
+    if (!hydrated || reduced === null || bootStarted.current) return;
     bootStarted.current = true;
     if (!reduced) setBoot(true);
-  }, [reduced]);
+  }, [hydrated, reduced]);
   const [playing, setPlaying] = useState(false);
   const [audioStatus, setAudioStatus] = useState("Stopped");
   const [thumb, setThumb] = useState({ top: 0, height: 20 });
   const [loading, setLoading] = useState(false);
-  const previous = useRef(path);
+  const previous = useRef<string | null>(null);
   useLoadingSound(loading);
   useEffect(() => {
-    if (previous.current !== path) {
-      previous.current = path;
+    if (!hydrated) return;
+    // Resolving the initial URL is hydration, not a navigation/loading event.
+    if (previous.current !== null && previous.current !== path) {
       main.current?.scrollTo(0, 0);
       main.current?.focus({ preventScroll: true });
       if (!reduced) setLoading(true);
     }
+    previous.current = path;
     const timer = setTimeout(() => setLoading(false), 700);
     return () => clearTimeout(timer);
-  }, [path, reduced]);
+  }, [path, reduced, hydrated]);
   useEffect(() => {
     const el = main.current;
     const track = trough.current;
@@ -237,7 +253,7 @@ export function Computer({ children }: { children: React.ReactNode }) {
             </div>
             <div className="plate">
               <span aria-hidden="true">
-                james&nbsp;<span>64</span>
+                zubair&nbsp;<span>37</span>
               </span>
               <div
                 role="group"

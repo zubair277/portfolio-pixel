@@ -5,14 +5,15 @@ import { createServer } from "node:http";
 import { readFile, mkdir, writeFile } from "node:fs/promises";
 import { resolve, extname } from "node:path";
 import { isCloudinaryImageUrl } from "../lib/cloudinary-policy.mjs";
+const content = JSON.parse(
+  await readFile(new URL("../lib/content.json", import.meta.url), "utf8"),
+);
 const routes = [
   "/",
   "/resume/",
   "/projects/",
   "/hire/",
-  "/projects/bearly-fit/",
-  "/projects/sosa/",
-  "/projects/daily-diamond/",
+  ...content.projects.map((project) => `/projects/${project.slug}/`),
   "/clicks/",
 ];
 const widths = [
@@ -319,7 +320,7 @@ try {
         await page.waitForURL(
           (url) => url.pathname.replace(/\/$/, "") === "/projects",
         );
-        for (let i = 0; i < 3; i++) {
+        for (let i = 0; i < content.projects.length; i++) {
           await page.locator(".card").nth(i).click();
           await page.waitForURL(/\/projects\/[^/]+\/?$/);
           await ready(page);
@@ -336,7 +337,7 @@ try {
           await ready(page);
           const recs = page.locator('button[aria-label^="Read all of"]');
           const count = await recs.count();
-          assert.equal(count, 11);
+          assert.equal(count, content.recommendations.length);
           for (let i = 0; i < count; i++) {
             const button = page.locator(".toggle").nth(i);
             await button.click();
@@ -360,20 +361,26 @@ try {
       await check(prefix + " filters multi-select and clear", async () => {
         await page.goto(origin + "/resume/");
         await ready(page);
-        assert.equal(await page.locator(".entry").count(), 12);
+        assert.equal(
+          await page.locator(".entry").count(),
+          content.roles.length,
+        );
         const chips = page.locator(".chips button");
-        assert.equal(await chips.count(), 15);
-        for (let i = 0; i < 15; i++) {
+        assert.equal(await chips.count(), content.filters.length);
+        for (let i = 0; i < content.filters.length; i++) {
           await chips.nth(i).click();
           assert.equal(await chips.nth(i).getAttribute("aria-pressed"), "true");
           await page
             .getByRole("button", { name: "Clear", exact: true })
             .click();
-          assert.equal(await page.locator(".entry").count(), 12);
+          assert.equal(
+            await page.locator(".entry").count(),
+            content.roles.length,
+          );
         }
-        await page.getByRole("button", { name: "Kotlin", exact: true }).click();
-        assert.equal(await page.locator(".entry").count(), 2);
-        await page.getByRole("button", { name: "PHP", exact: true }).click();
+        await page.getByRole("button", { name: "Python", exact: true }).click();
+        assert.equal(await page.locator(".entry").count(), 1);
+        await page.getByRole("button", { name: "React", exact: true }).click();
         assert.equal(
           await page.locator('.chips button[aria-pressed="true"]').count(),
           2,
@@ -527,35 +534,55 @@ try {
             .evaluate((a) => a.paused && a.currentTime === 0),
         );
       });
-      await check(prefix + " local PDF", async () => {
-        const pdf = await ctx.request.get(origin + "/cv/james-mahy-cv.pdf");
-        assert.equal(pdf.status(), 200);
-        assert.equal((await pdf.body()).subarray(0, 5).toString(), "%PDF-");
-        const pdfPage = await ctx.newPage();
-        await pdfPage.goto(origin + "/cv/james-mahy-cv.pdf");
-        await pdfPage.waitForTimeout(2500);
-        await pdfPage.screenshot({
-          path: resolve(resultDir, `pdf-${blocked}-${viewport.width}.png`),
-        });
-        results.pdfFrames ??= [];
-        results.pdfFrames.push({
-          blocked,
-          width: viewport.width,
-          frames: pdfPage.frames().map((f) => f.url()),
-        });
-        await writeFile(
-          resolve(resultDir, `pdf-${blocked}-${viewport.width}.html`),
-          await pdfPage.content(),
-        );
-        assert(
-          (await pdfPage.content()).includes("pdf_embedder.css") ||
-            (await pdfPage.locator("embed, iframe").count()) > 0,
-        );
-        await pdfPage.screenshot({
-          path: resolve(resultDir, `pdf-${blocked}-${viewport.width}.png`),
-        });
-        await pdfPage.close();
-      });
+      await check(
+        prefix + " verified contact actions and unavailable CV",
+        async () => {
+          await page.goto(origin + "/hire/");
+          await ready(page);
+          assert.equal(
+            await page
+              .getByRole("link", { name: "E-mail me" })
+              .getAttribute("href"),
+            "mailto:sayedzubair0304004@gmail.com",
+          );
+          assert.equal(
+            await page
+              .getByRole("link", { name: "LinkedIn", exact: true })
+              .first()
+              .getAttribute("href"),
+            "https://www.linkedin.com/in/sayed-zubair/",
+          );
+          const cv = page.getByRole("link", {
+            name: "CV pending",
+            exact: true,
+          });
+          assert.equal(await cv.getAttribute("aria-disabled"), "true");
+          assert.equal(await cv.getAttribute("href"), null);
+          const unchangedUrl = page.url();
+          assert.equal(await cv.isEnabled(), false);
+          await cv.click({ force: true });
+          await cv.focus();
+          await page.keyboard.press("Enter");
+          assert.equal(
+            page.url(),
+            unchangedUrl,
+            "Unavailable CV must not navigate",
+          );
+          await page.goto(origin + "/resume/");
+          await ready(page);
+          const resumeCv = page.locator("a.download");
+          assert.equal(await resumeCv.getAttribute("aria-disabled"), "true");
+          assert.equal(await resumeCv.getAttribute("href"), null);
+          const originalCv = await ctx.request.get(
+            origin + "/cv/james-mahy-cv.pdf",
+          );
+          assert.equal(
+            originalCv.status(),
+            404,
+            "Original owner's CV must not be publicly served",
+          );
+        },
+      );
       if (blocked)
         await check(prefix + " external blocking enforced", async () => {
           assert.equal(
