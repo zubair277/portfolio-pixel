@@ -1,8 +1,8 @@
 {
   "$schema": "https://openapi.vercel.sh/vercel.json",
   "framework": null,
-  "installCommand": "npm ci --prefix modern-app",
-  "buildCommand": "npm run build --prefix modern-app",
+  "installCommand": "cd modern-app && npm ci",
+  "buildCommand": "cd modern-app && npm run build",
   "outputDirectory": "modern-app/out",
   "trailingSlash": true
 }
