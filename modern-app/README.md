@@ -25,6 +25,12 @@ Open **http://127.0.0.1:3000**. `npm start` serves the static `out/` export usin
 
 After building, `out/` contains everything needed to run the portfolio offline, including the photography empty state. Configured Cloudinary photographs require internet; no offline image cache is implemented. It can be copied to another machine with a static HTTP server; Node dependencies are not needed to serve it. Optional outbound social/project links and email open their original destinations.
 
+## Vercel deployment
+
+Import `zubair277/portfolio-pixel` with the Vercel Root Directory left at the repository root (`.`). The root `vercel.json` installs the locked dependencies in `modern-app`, runs its production build, and publishes only `modern-app/out` with directory routing. It selects the Other framework preset because this deployment serves the existing static export.
+
+Deploy the latest `main` commit after changing these settings. Do not set the Output Directory to the repository root or `.next`; neither contains the exported homepage. If an existing project uses a different Root Directory, change it to `.` so Vercel reads the root configuration. No application or visual changes are needed for this hosting setup.
+
 ## Checks
 
 ```sh
